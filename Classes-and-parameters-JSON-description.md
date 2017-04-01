@@ -29,7 +29,7 @@ The structure of that JSON file is described below.
         {
           "type": "dropdown-menu", 
           "name": "menu1", 
-          "menuitems": 
+          "menu-items": 
           [
             "item1name",
             "item2name",
