@@ -25,7 +25,7 @@ The structure of that JSON file is described below.
         {
           "type": "input-group",
           "name": "phone number",
-          "placeholder": "+7"
+          "addon": "+7"
         },
         
         {
