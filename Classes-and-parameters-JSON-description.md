@@ -5,7 +5,7 @@ While configuring the job, user of the system should should modify the JSON file
 The structure of that JSON file is described below.
 
     {
-      "general-objects-name": "Objects",
+      "general-classes-name": "Objects",
 
       "classes":
       [
