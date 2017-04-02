@@ -5,7 +5,7 @@ While configuring the job, user of the system should should modify the JSON file
 The structure of that JSON file is described below.
 
     {
-      "general-classes-name": "Objects",
+      "generalClassesName": "Objects",
 
       "classes":
       [
@@ -31,7 +31,7 @@ The structure of that JSON file is described below.
         {
           "type": "dropdown-menu", 
           "name": "menu1", 
-          "menu-items": 
+          "menuItems": 
           [
             "item1name",
             "item2name",
