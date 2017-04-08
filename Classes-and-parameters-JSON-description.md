@@ -5,37 +5,35 @@ While configuring the job, user of the system should should modify the JSON file
 The structure of that JSON file is described below.
 
     {
-      "generalClassesName": "Objects",
-
       "classes":
       [
-        "class00",
-        "class01",
-        "class02",
-        "class0N"
+        "class 0",
+        "class 1",
+        "class 2",
+        "class N"
       ],
     
       "parameters":
       [
         {
-          "type": "checkbox", 
+          "type": "boolean",
           "name": "is occluded"
         },
-        
+    
         {
-          "type": "input-group",
+          "type": "string",
           "name": "phone number",
-          "addon": "+7"
+          "prefix": "+7"
         },
-        
+    
         {
-          "type": "dropdown-menu", 
-          "name": "menu1", 
-          "menuItems": 
+          "type": "select",
+          "name": "select an option",
+          "options":
           [
-            "item1name",
-            "item2name",
-            "itemNname"
+            "option 1 name",
+            "option 2 name",
+            "option N name"
           ]
         }
       ]
