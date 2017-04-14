@@ -10,26 +10,26 @@ in order to distribute them to systems components during design iterations.
 Shall Statement | Functional Responsibility
 --------------- | -------------------------
 The system shall present users with an image to be labeled | 1. Present an image from the specified source
-The system shall allow users to draw polygons on the image | 2. Handle сlicks on the image <br> 3. Draw points / lines over the image <br> 4. Save points coordinates
+The system shall allow users to draw polygons on the image | 2. Handle сlicks on the image <br> 3. Save points coordinates <br> 4. Display / Invalidate graphical representation of the markup according to the coordinates of currently saved points
 The system shall allow users to assign a class to the labelled object | 5. Receive data from a remote server <br> 6. Parse JSON with classes <br> 7. Display classes specified for the job <br> 8. Handle user's selection of a class <br> 9. Save users selection of a class
-The system shall allow users to modify points of the labelled object | 9. Handle clicks on saved points over the image <br> 10. Delete points / lines from GUI <br> 11. Delete saved points <br> 12. Draw points / lines over the image <br> 13. Save points coordinates
+The system shall allow users to modify points of the labelled object | 10. Handle clicks on saved points over the image <br> 11. Delete saved points <br> 12. Save points coordinates <br> 13. Invalidate graphical representation of the markup according to the coordinates of currently saved points
 The system shall allow users to add parameters to the labeled object | 14. Receive data from a remote server <br> 15. Parse JSON with parameters <br> 16. Display parameters specified for the job <br> 17. Handle user's selection of parameters <br> 18. Save users selection of parameters
 The system shall be able to use images from a remote dataset | 19. Configure dataset location <br> 20. Receive data from a remote server
 The system shall be able to accept URL's for images from remote dataset | 21. Present an image from a remote source
 The system shall allow users to specify classes for a job | 22. Specify classes for a job <br> 23. Save data on the remote server
-The system shall allow user to modify the scale of the image | 24. Handle clicks on increase / decrease scale buttons <br> 25. Increase / decrease images scale <br> 26. Delete points / lines <br> 27. Draw points / lines over the image
-The system shall allow users to select labeled object to modify / delete | 28. Handle the selection of the labelled object
-The system shall allow users to modify class of the labeled object | 29. Delete saved users selection of a class for the labelled object. <br> 30. Handle user's selection of a class <br> 31. Save users selection of a class
-The system shall allow users to modify parameters of the labeled object | 32. Delete saved users selection of parameters for the labelled object. <br> 33. Handle user's selection of parameters <br> 34. Save users selection parameters
-The system shall allow users to delete selected labeled object | 
-The system shall allow users to export markup as JSON | 
-The system shall allow user to modify brightness of the image | 
-The system shall support integration with third-party classificators | 
-The system shall allow users to markup images by contours (lines) recommendation | 
-The system shall suggest users the most likely class for the labeled area | 
-The system shall run multiple jobs on one instance of itself | 
-The system shall allow users to markup the zones on the image with scribbling on them | 
-The system shall check the quality of images markup | 
+The system shall allow user to modify the scale of the image | 24. Handle clicks on increase / decrease scale buttons <br> 25. Increase / decrease images scale <br> 26. Invalidate graphical representation of the markup according to the current scale of the image
+The system shall allow users to select labeled object to modify / delete | 27. Handle the selection of the labelled object
+The system shall allow users to modify class of the labeled object | 28. Delete saved users selection of a class for the labelled object <br> 29. Handle user's selection of a class <br> 30. Save users selection of a class
+The system shall allow users to modify parameters of the labeled object | 31. Delete saved users selection of parameters for the labelled object <br> 32. Handle user's selection of parameters <br> 33. Save users selection parameters
+The system shall allow users to delete selected labeled object | 34. Delete saved points <br> 35. Invalidate graphical representation of the markup according to the coordinates of currently saved points <br> 36. Delete saved users selection of a class for the labelled object <br>  37. Delete saved users selection of parameters for the labelled object
+The system shall allow users to export markup as JSON | 38. Generate a JSON with currently saved markup data (points, classes, parameters for all objects labelled on the image, and markup quality) <br> 39. Handle requests to GET markup data from the system
+The system shall allow user to modify brightness of the image | 40. Increase / Decrease brightness of the image
+The system shall support integration with third-party classificators | 41. Convert marked-up image into third-party classificator-receivable format <br> 42. Send data to the third-party classificator <br> 43. Receive data from the third-party classificator <br> 44. Convert data received from the classificator to a format supported by the system <br> 45. Display selection of the class suggested by a third-party classificator
+The system shall allow users to markup images by contours (lines) recommendation | 46. Convert an image into recommendation method-receivable format <br> 47. Execute contours recommendation <br> 48. Convert recommendation data to a format supported by the system <br> 49. Invalidate graphical representation of the markup according to the coordinates of currently saved points
+The system shall run multiple jobs on one instance of itself | 50. Select / add / remove a job
+The system shall allow users to markup the zones on the image with scribbling on them | 51. Handle scribbling over the image <br> 52. Convert scribbled area into a polygon <br> 53. Invalidate graphical representation of the markup according to the coordinates of currently saved points
+The system shall check the quality of images markup | 54. Convert marked-up image into quality checker-receivable format <br> 55. Check the quality of the markup <br> 56. Save information about the quality of the image
+The system shall support user authorization | 57. Register a user in the system <br> 58. Log in a user in the system <br> 59. Log out the user from the system
 
 After defining the scope of the system in terms of functional requirements, 
 we can think about quality attributes, which will shape the architecture.
@@ -191,3 +191,17 @@ The resulting table is presented below:
         </td>
     </tr>    
 </table>
+
+## Constraints
+
+### Technical Constraints
+
+* The system should be implemented as a web-service
+* JavaScript should be used on the frontend
+* Python or/and JavaScript should be used on the backend
+* The system should work in [Chromium Browser](http://www.chromium.org/Home) (ver. 55+) 
+
+### Buisiness Constraints
+
+* The system should support integration with the [Yandex.Toloka crowdsourcing system](https://toloka.yandex.ru/)
+* The system should be reseased before August 9, 2017
