@@ -98,7 +98,7 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="6">
+        <td rowspan="5">
             Reduce cost of dataset preparation
         </td>
         <td rowspan="3">
@@ -164,7 +164,7 @@ The resulting table is presented below:
         </td>
     </tr>
     <tr>
-        <td rowspan="2">
+        <td>
             Ensure that system do not lose markup data  
         </td>       
         <td>
@@ -182,48 +182,20 @@ The resulting table is presented below:
         </td>
     </tr>
     <tr>
-        <td>
-            Testability?
-        </td>
-        <td>
-            .
-        </td>
-        <td>
-            .
-        </td>
-        <td>
-            .
-        </td>
-    </tr>
-    <tr>
-        <td rowspan="3">
+        <td rowspan="2">
             Increase markup quality
         </td>
-        <td rowspan="3">
+        <td rowspan="2">
             Support markup quality control
         </td>       
         <td>
-            Testability?
+            Functional Correctness
         </td>
         <td>
-            .
+            Saved coordinates of markup points should not differ from the ones pointed out by a user more than on 5 pixels
         </td>
         <td>
-            .
-        </td>
-        <td>
-            .
-        </td>
-    </tr>
-    <tr>
-        <td>
-            Functional Correctness?
-        </td>
-        <td>
-            .
-        </td>
-        <td>
-            .
+            (Would, )
         </td>
         <td>
             .
@@ -231,38 +203,49 @@ The resulting table is presented below:
     </tr>
     <tr>
         <td>
-            Authenticity?
+            Authenticity
         </td>
         <td>
-            .
+            All markup results should contain identification data of the user who performed image markup
         </td>
         <td>
-            .
+            (Would, )
         </td>
         <td>
             .
         </td>
     </tr>
     <tr>
-        <td>
+        <td rowspan="2">
             Provide a universal (configurable for different jobs) tool for images markup
         </td>
-        <td>
+        <td rowspan="2">
             Support configuration of datasets, jobs parameters and classes   
         </td>       
-        <td>
+        <td rowspan="2">
             Modifiability
         </td>
         <td>
-            .
+            A user should be able to configure classes or parameters for the job without introducing new defects 
+            to the system
         </td>
         <td>
-            .
+            (Want, )
         </td>
         <td>
             .
         </td>
     </tr>
+        <td>
+            A user should be able to configure classes or parameters for the job by editing data in no more than 1 file
+        </td>
+        <td>
+            (Want, )
+        </td>
+        <td>
+            .
+        </td>
+    </tr>    
     <tr>
         <td>
             Improve Innosoft company's reputation
@@ -315,10 +298,10 @@ The resulting table is presented below:
             Interoperability
         </td>
         <td>
-            .
+            The system should return JSON values for all requests from third-party classificators
         </td>
         <td>
-            .
+            (Want, )
         </td>
         <td>
             .
