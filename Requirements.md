@@ -108,10 +108,10 @@ The resulting table is presented below:
             Operability
         </td>
         <td>
-            .
+            Markup process must take less than 5 minutes
         </td>
         <td>
-            .
+            (Must, )
         </td>
         <td>
             .
@@ -122,10 +122,10 @@ The resulting table is presented below:
             User Error Protection
         </td>
         <td>
-            .
+            A user can undo addition of the previous markup point in less than 5 seconds
         </td>
         <td>
-            .
+            (Would, )
         </td>
         <td>
             .
@@ -136,10 +136,10 @@ The resulting table is presented below:
             Time Behaviour
         </td>
         <td>
-            .
+            Systems webpage on which images can be labelled should opened on local host in less than 1 second
         </td>
         <td>
-            .
+            (Should, )
         </td>
         <td>
             .
@@ -153,10 +153,11 @@ The resulting table is presented below:
             Installability
         </td>
         <td>
-            .
+            Procedure of the system installation should take less than 60 minutes. 
+            Ideally should be improved to less than 10 minutes
         </td>
         <td>
-            .
+            (Must, )
         </td>
         <td>
             .
@@ -170,10 +171,11 @@ The resulting table is presented below:
             Fault Tolerance
         </td>
         <td>
-            .
+            The system should be designed in a way that assures availability of a proper notification in case of 
+            arriving events’ overload (i.e. the responses are processed)
         </td>
         <td>
-            .
+            (Should, )
         </td>
         <td>
             .
@@ -272,10 +274,10 @@ The resulting table is presented below:
             Testability
         </td>
         <td>
-            .
+            Statement coverage of 80% is achieved
         </td>
         <td>
-            .
+            (Should, )
         </td>
         <td>
             .
@@ -292,10 +294,11 @@ The resulting table is presented below:
             Learnability
         </td>
         <td>
-            .
+            A user should understand the basic workflow of the system after acquiainting with a user tutorial for 
+            not more than 15 minutes 
         </td>
         <td>
-            .
+            (Must, )
         </td>
         <td>
             .
