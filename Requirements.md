@@ -22,7 +22,7 @@ The system shall allow users to select labeled object to modify / delete | 27. H
 The system shall allow users to modify class of the labeled object | 28. Delete saved users selection of a class for the labelled object <br> 29. Handle user's selection of a class <br> 30. Save users selection of a class
 The system shall allow users to modify parameters of the labeled object | 31. Delete saved users selection of parameters for the labelled object <br> 32. Handle user's selection of parameters <br> 33. Save users selection parameters
 The system shall allow users to delete selected labeled object | 34. Delete saved points <br> 35. Invalidate graphical representation of the markup according to the coordinates of currently saved points <br> 36. Delete saved users selection of a class for the labelled object <br>  37. Delete saved users selection of parameters for the labelled object
-The system shall allow users to export markup as JSON | 38. Generate a JSON with currently saved markup data (points, classes, parameters for all objects labelled on the image, and markup quality) <br> 39. Handle requests to GET markup data from the system
+The system shall allow users to export markup as JSON | 38. Generate a JSON with currently saved markup data (points, classes, parameters for all objects labelled on the image, markup quality, and identification data of the user who performed image markup) <br> 39. Handle requests to GET markup data from the system
 The system shall allow user to modify brightness of the image | 40. Increase / Decrease brightness of the image
 The system shall support integration with third-party classificators | 41. Convert marked-up image into third-party classificator-receivable format <br> 42. Send data to the third-party classificator <br> 43. Receive data from the third-party classificator <br> 44. Convert data received from the classificator to a format supported by the system <br> 45. Display selection of the class suggested by a third-party classificator
 The system shall allow users to markup images by contours (lines) recommendation | 46. Convert an image into recommendation method-receivable format <br> 47. Execute contours recommendation <br> 48. Convert recommendation data to a format supported by the system <br> 49. Invalidate graphical representation of the markup according to the coordinates of currently saved points
@@ -46,18 +46,22 @@ during the design and development of our application:
 * Usability (Operability, Learnabiliy, Accessability, User Error Protection)
 * Performance Efficiecny (Time Behaviour)
 * Reliability (Fault Tolerance)
-* Maintainability (Testability)
+* Maintainability (Testability, Modifiability, Reusability)
 * Functional Suitability (Functional Correctness)
 * Performance Efficiency (Resource Utilization)
 * Portability (Installability)
+* Security (Authenticity, Confidentiality)
+* Compatibility (Interoperability)
 
 [//]: # (Usability: Operability, Learnabiliy, Accessability, User Error Protection)
 [//]: # (Performance Efficiecny: Time Behaviour)
 [//]: # (Reliability: Fault Tolerance, Maturity)
-[//]: # (Maintainability: Testability, Modifiability, )
+[//]: # (Maintainability: Testability, Modifiability, Reusability)
 [//]: # (Functional Suitability: Functional Correctness)
 [//]: # (Performance Efficiency: Resource Utilization)
 [//]: # (Portability: Installability)
+[//]: # (Security: Authenticity, Confidentiality)
+[//]: # (Compatibility: Interoperability)
 
 In order to have traceability between our business goals and quality attributes, 
 we analyzed the business goals of *LabelThem* project, transferring them to 
@@ -94,14 +98,76 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="2">
-            Minimize cost of dataset preparation
+        <td rowspan="6">
+            Reduce cost of dataset preparation
         </td>
-        <td>
+        <td rowspan="3">
             Minimize time to markup an image
         </td>       
         <td>
+            Operability
+        </td>
+        <td>
             .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
+    <tr>     
+        <td>
+            User Error Protection
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
+    <tr>     
+        <td>
+            Time Behaviour
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr> 
+    <tr>
+        <td>
+            Minimize system setup time   
+        </td>       
+        <td>
+            Installability
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
+    <tr>
+        <td rowspan="2">
+            Ensure that system do not lose markup data  
+        </td>       
+        <td>
+            Fault Tolerance
         </td>
         <td>
             .
@@ -115,10 +181,7 @@ The resulting table is presented below:
     </tr>
     <tr>
         <td>
-            .   
-        </td>       
-        <td>
-            .
+            Testability?
         </td>
         <td>
             .
@@ -129,16 +192,16 @@ The resulting table is presented below:
         <td>
             .
         </td>
-    </tr>    
+    </tr>
     <tr>
-        <td>
+        <td rowspan="3">
             Increase markup quality
         </td>
-        <td>
-            .   
+        <td rowspan="3">
+            Support markup quality control
         </td>       
         <td>
-            .
+            Testability?
         </td>
         <td>
             .
@@ -152,13 +215,7 @@ The resulting table is presented below:
     </tr>
     <tr>
         <td>
-            Provide quick on demand dataset preparation
-        </td>
-        <td>
-            .   
-        </td>       
-        <td>
-            .
+            Functional Correctness?
         </td>
         <td>
             .
@@ -169,16 +226,30 @@ The resulting table is presented below:
         <td>
             .
         </td>
-    </tr>    
+    </tr>
+    <tr>
+        <td>
+            Authenticity?
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
     <tr>
         <td>
             Provide a universal (configurable for different jobs) tool for images markup
         </td>
         <td>
-            .   
+            Support configuration of datasets, jobs parameters and classes   
         </td>       
         <td>
-            .
+            Modifiability
         </td>
         <td>
             .
@@ -189,7 +260,67 @@ The resulting table is presented below:
         <td>
             .
         </td>
-    </tr>    
+    </tr>
+    <tr>
+        <td>
+            Improve Innosoft company's reputation
+        </td>
+        <td>
+            The system should be available to the open-source community
+        </td>       
+        <td>
+            Testability
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Ease of systems usage
+        </td>
+        <td>
+            Image markup workflow should be trivial to the user
+        </td>       
+        <td>
+            Learnability
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Replace labor with automation
+        </td>
+        <td>
+            Support integration with third-party claffificators
+        </td>       
+        <td>
+            Interoperability
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+        <td>
+            .
+        </td>
+    </tr> 
 </table>
 
 ## Constraints
@@ -199,7 +330,8 @@ The resulting table is presented below:
 * The system should be implemented as a web-service
 * JavaScript should be used on the frontend
 * Python or/and JavaScript should be used on the backend
-* The system should work in [Chromium Browser](http://www.chromium.org/Home) (ver. 55+) 
+* The system should work in [Chromium Browser](http://www.chromium.org/Home) (ver. 55+)
+* Systems users are supposed to have a computer mouse with at least two buttons and a "wheel"
 
 ### Buisiness Constraints
 
