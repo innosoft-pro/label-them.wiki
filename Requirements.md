@@ -111,7 +111,7 @@ The resulting table is presented below:
             Markup process must take less than 5 minutes
         </td>
         <td>
-            (Must, )
+            (Must, Low)
         </td>
         <td>
             .
@@ -125,7 +125,7 @@ The resulting table is presented below:
             A user can undo addition of the previous markup point in less than 5 seconds
         </td>
         <td>
-            (Would, )
+            (Would, Medium)
         </td>
         <td>
             .
@@ -139,7 +139,7 @@ The resulting table is presented below:
             Systems webpage on which images can be labelled should opened on local host in less than 1 second
         </td>
         <td>
-            (Should, )
+            (Should, Medium)
         </td>
         <td>
             .
@@ -157,7 +157,7 @@ The resulting table is presented below:
             Ideally should be improved to less than 10 minutes
         </td>
         <td>
-            (Must, )
+            (Must, Low)
         </td>
         <td>
             .
@@ -175,7 +175,7 @@ The resulting table is presented below:
             arriving events’ overload (i.e. the responses are processed)
         </td>
         <td>
-            (Should, )
+            (Should, High)
         </td>
         <td>
             .
@@ -195,7 +195,7 @@ The resulting table is presented below:
             Saved coordinates of markup points should not differ from the ones pointed out by a user more than on 5 pixels
         </td>
         <td>
-            (Would, )
+            (Would, Low)
         </td>
         <td>
             .
@@ -209,7 +209,7 @@ The resulting table is presented below:
             All markup results should contain identification data of the user who performed image markup
         </td>
         <td>
-            (Would, )
+            (Would, Low)
         </td>
         <td>
             .
@@ -230,7 +230,7 @@ The resulting table is presented below:
             to the system
         </td>
         <td>
-            (Want, )
+            (Want, Medium)
         </td>
         <td>
             .
@@ -240,7 +240,7 @@ The resulting table is presented below:
             A user should be able to configure classes or parameters for the job by editing data in no more than 1 file
         </td>
         <td>
-            (Want, )
+            (Want, Medium)
         </td>
         <td>
             .
@@ -260,7 +260,7 @@ The resulting table is presented below:
             Statement coverage of 80% is achieved
         </td>
         <td>
-            (Should, )
+            (Should, Low)
         </td>
         <td>
             .
@@ -281,7 +281,7 @@ The resulting table is presented below:
             not more than 15 minutes 
         </td>
         <td>
-            (Must, )
+            (Must, Low)
         </td>
         <td>
             .
@@ -301,7 +301,7 @@ The resulting table is presented below:
             The system should return JSON values for all requests from third-party classificators
         </td>
         <td>
-            (Want, )
+            (Want, Low)
         </td>
         <td>
             .
@@ -318,8 +318,10 @@ The resulting table is presented below:
 * Python or/and JavaScript should be used on the backend
 * The system should work in [Chromium Browser](http://www.chromium.org/Home) (ver. 55+)
 * Systems users are supposed to have a computer mouse with at least two buttons and a "wheel"
+* The system should be implemented as both a stand-alone application, 
+and as a [Yandex.Toloka](https://toloka.yandex.ru/)-hosted and integrated system
 
 ### Buisiness Constraints
 
-* The system should support integration with the [Yandex.Toloka crowdsourcing system](https://toloka.yandex.ru/)
+[//]: # (The system should support integration with the [Yandex.Toloka crowdsourcing system](https://toloka.yandex.ru/)
 * The system should be reseased before August 9, 2017
