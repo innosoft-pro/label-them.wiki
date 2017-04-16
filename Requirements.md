@@ -98,7 +98,7 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="7">
+        <td rowspan="8">
             Reduce cost of dataset preparation
         </td>
         <td rowspan="3">
@@ -191,6 +191,23 @@ The resulting table is presented below:
             Removal from service
         </td>
     </tr>
+    <tr>
+        <td>
+            Replace labor with automation by supporting integration with third-party claffificators
+        </td>       
+        <td>
+            Interoperability
+        </td>
+        <td>
+            The system should return JSON values for all requests from third-party classificators
+        </td>
+        <td>
+            (Would, Low)
+        </td>
+        <td>
+           Tailor Interface
+        </td>
+    </tr> 
     <tr>
         <td rowspan="2">
             Increase markup quality
@@ -333,26 +350,6 @@ The resulting table is presented below:
             Maintain task model
         </td>
     </tr>
-    <tr>
-        <td>
-            Replace labor with automation
-        </td>
-        <td>
-            Support integration with third-party claffificators
-        </td>       
-        <td>
-            Interoperability
-        </td>
-        <td>
-            The system should return JSON values for all requests from third-party classificators
-        </td>
-        <td>
-            (Would, Low)
-        </td>
-        <td>
-           Tailor Interface
-        </td>
-    </tr> 
 </table>
 
 ## Constraints
