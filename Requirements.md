@@ -70,8 +70,8 @@ we came up with quality attribute scenarios, prioritized them (first value is
 a business priority – how important this goal is from a business perspective, 
 and the second one is a development priority – how critical it is to implement 
 this engineering objective in relation to the whole system). After that, we came 
-up with architecture tactics ([Paul Clements, Felix Bachmann, Len Bass, et al., 
-*Documenting Software Architecture*, 2011, p.89](https://www.amazon.com/Documenting-Software-Architectures-Views-Beyond/dp/0321552687)), 
+up with architecture tactics ([Bass, L., Clements, P. & Kazman, R., 2012. Software Architecture in Practice, 
+Addison-Wesley, p.89](http://a.co/iHWvpmK)), 
 which are techniques that an architect can use to achieve the required quality attributes. 
 
 The resulting table is presented below:
