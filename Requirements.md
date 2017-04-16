@@ -14,8 +14,8 @@ The system shall allow users to draw polygons on the image | 2. Handle сlicks o
 The system shall allow users to assign a class to the labelled object | 5. Receive data from a remote server <br> 6. Parse JSON with classes <br> 7. Display classes specified for the job <br> 8. Handle user's selection of a class <br> 9. Save users selection of a class
 The system shall allow users to modify points of the labelled object | 10. Handle clicks on saved points over the image <br> 11. Delete saved points <br> 12. Save points coordinates <br> 13. Invalidate graphical representation of the markup according to the coordinates of currently saved points
 The system shall allow users to add parameters to the labeled object | 14. Receive data from a remote server <br> 15. Parse JSON with parameters <br> 16. Display parameters specified for the job <br> 17. Handle user's selection of parameters <br> 18. Save users selection of parameters
-The system shall be able to use images from a remote dataset | 19. Configure dataset location <br> 20. Receive data from a remote server
-The system shall be able to accept URL's for images from remote dataset | 21. Present an image from a remote source
+The system shall allow user to configure the location of a dataset | 19. Configure dataset location
+The system shall be able to use images from a remote dataset by accepting URL's as images sources | 20. Receive data from a remote server <br> 21. Present an image from a remote source
 The system shall allow users to specify classes and parameters for a job | 22. Specify classes / parameters for a job <br> 23. Save data on the remote server
 The system shall allow user to modify the scale of the image | 24. Handle clicks on increase / decrease scale buttons <br> 25. Increase / decrease images scale <br> 26. Invalidate graphical representation of the markup according to the current scale of the image
 The system shall allow users to select labeled object to modify / delete | 27. Handle the selection of the labelled object
