@@ -139,13 +139,8 @@ The resulting table is presented below:
             Systems webpage on which images can be labelled should opened on local host in less than 1 second
         </td>
         <td rowspan="2">
-            (Should, Medium)
+            (Should, Low)
         </td>
-        <td>
-            Reduce overhead
-        </td>
-    </tr>
-    <tr>     
         <td>
             Improve resource efficiency
         </td>
@@ -235,7 +230,7 @@ The resulting table is presented below:
             to the system
         </td>
         <td>
-            (Want, Medium)
+            (Would, Medium)
         </td>
         <td>
             .
@@ -245,7 +240,7 @@ The resulting table is presented below:
             A user should be able to configure classes or parameters for the job by editing data in no more than 1 file
         </td>
         <td>
-            (Want, Medium)
+            (Would, Medium)
         </td>
         <td>
             .
@@ -306,7 +301,7 @@ The resulting table is presented below:
             The system should return JSON values for all requests from third-party classificators
         </td>
         <td>
-            (Want, Low)
+            (Would, Low)
         </td>
         <td>
             .
