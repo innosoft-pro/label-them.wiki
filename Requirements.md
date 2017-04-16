@@ -98,7 +98,7 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="5">
+        <td rowspan="7">
             Reduce cost of dataset preparation
         </td>
         <td rowspan="3">
@@ -160,25 +160,35 @@ The resulting table is presented below:
             (Must, Low)
         </td>
         <td>
-            .
+            Minimize Platform Dependencies
+        </td>
+    </tr>
+    <tr>
+        <td rowspan="3">
+            Ensure that system do not lose markup data  
+        </td>       
+        <td rowspan="3">
+            Fault Tolerance
+        </td>
+        <td rowspan="3">
+            The system should be designed in a way that assures availability of a proper notification in case of 
+            arriving events’ overload (i.e. the responses are processed)
+        </td>
+        <td rowspan="3">
+            (Should, High)
+        </td>
+        <td>
+            Ping/echo
         </td>
     </tr>
     <tr>
         <td>
-            Ensure that system do not lose markup data  
-        </td>       
-        <td>
-            Fault Tolerance
+            Exception handling
         </td>
+    </tr>
+    <tr>
         <td>
-            The system should be designed in a way that assures availability of a proper notification in case of 
-            arriving events’ overload (i.e. the responses are processed)
-        </td>
-        <td>
-            (Should, High)
-        </td>
-        <td>
-            .
+            Removal from service
         </td>
     </tr>
     <tr>
@@ -198,7 +208,7 @@ The resulting table is presented below:
             (Would, Low)
         </td>
         <td>
-            .
+            -
         </td>
     </tr>
     <tr>
@@ -212,7 +222,7 @@ The resulting table is presented below:
             (Would, Low)
         </td>
         <td>
-            .
+            Identify Actors
         </td>
     </tr>
     <tr>
@@ -232,8 +242,8 @@ The resulting table is presented below:
         <td>
             (Would, Medium)
         </td>
-        <td>
-            .
+        <td rowspan="2">
+            Encapsulate
         </td>
     </tr>
         <td>
@@ -242,42 +252,64 @@ The resulting table is presented below:
         <td>
             (Would, Medium)
         </td>
-        <td>
-            .
-        </td>
     </tr>    
     <tr>
-        <td rowspan="2">
+        <td rowspan="7">
             Improve Innosoft company's reputation
         </td>
-        <td rowspan="2">
-            TImprove open-source community involvment in project development
+        <td rowspan="7">
+            Improve open-source community involvment in project development
         </td>       
-        <td>
+        <td rowspan="2">
             Testability
         </td>
-        <td>
+        <td rowspan="2">
             Statement coverage of 80% is achieved
         </td>
-        <td>
+        <td rowspan="2">
             (Should, Low)
         </td>
         <td>
-            .
+            Abstract data sources
+        </td>
+    </tr>
+    </tr>
+        <td>
+            Limit structural complexity
         </td>
     </tr>
     <tr>    
-        <td>
+        <td rowspan="5">
             Modularity
         </td>
-        <td>
-            Modification to available tools or data collection workflow will affect no more than 1 module
+        <td rowspan="5">
+            Modification to available tools or data collection workflow will affect no more than 2 modules
         </td>
-        <td>
+        <td rowspan="5">
             (Would, High)
         </td>
         <td>
-            .
+            Split module
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Increase semantic coherence
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Use an intermediary (Publish-subscribe)
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Abstract common services
+        </td>
+    </tr>
+    <tr>
+        <td>
+            Defer binding (Publish-subscribe)
         </td>
     </tr>
     <tr>
@@ -318,7 +350,7 @@ The resulting table is presented below:
             (Would, Low)
         </td>
         <td>
-            .
+           Tailor Interface
         </td>
     </tr> 
 </table>
