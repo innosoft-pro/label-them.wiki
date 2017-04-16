@@ -1,10 +1,10 @@
 ## Functional Requirements
 
-Functional requirements are not affecting on architecture decisions directly, 
+Functional requirements do not affect on architecture decisions directly, 
 but provide an evidence of what software will do and a baseline for thinking about 
 quality attributes. For *LabelThem* we have decided to use a lightweight way to capture 
 functional requirements, namely by capturing [shall statements](http://epf.eclipse.org/wikis/openup/core.tech.common.extend_supp/guidances/guidelines/writing_good_requirements_48248536.html). 
-Later, from those shall requirements, we have derived a list of functional responsibilities, 
+Later, from those shall statements, we have derived a list of functional responsibilities, 
 in order to distribute them to systems components during design iterations.
 
 Shall Statement | Functional Responsibility
