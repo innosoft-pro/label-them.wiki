@@ -364,7 +364,7 @@ The resulting table is presented below:
 * The system should be implemented as both a stand-alone application, 
 and as a [Yandex.Toloka](https://toloka.yandex.ru/)-hosted and integrated system
 
-### Buisiness Constraints
+### Business Constraints
 
 [//]: # (The system should support integration with the [Yandex.Toloka crowdsourcing system](https://toloka.yandex.ru/)
 * The system should be reseased before August 9, 2017
