@@ -98,10 +98,10 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="6">
+        <td rowspan="5">
             Reduce cost of dataset preparation
         </td>
-        <td rowspan="4">
+        <td rowspan="3">
             Minimize time to markup an image
         </td>       
         <td>
@@ -132,13 +132,13 @@ The resulting table is presented below:
         </td>
     </tr>
     <tr>     
-        <td rowspan="2">
+        <td>
             Time Behaviour
         </td>
-        <td rowspan="2">
+        <td>
             Systems webpage on which images can be labelled should opened on local host in less than 1 second
         </td>
-        <td rowspan="2">
+        <td>
             (Should, Low)
         </td>
         <td>
@@ -247,11 +247,11 @@ The resulting table is presented below:
         </td>
     </tr>    
     <tr>
-        <td>
+        <td rowspan="2">
             Improve Innosoft company's reputation
         </td>
-        <td>
-            The system should be available to the open-source community
+        <td rowspan="2">
+            TImprove open-source community involvment in project development
         </td>       
         <td>
             Testability
@@ -261,6 +261,20 @@ The resulting table is presented below:
         </td>
         <td>
             (Should, Low)
+        </td>
+        <td>
+            .
+        </td>
+    </tr>
+    <tr>    
+        <td>
+            Modularity
+        </td>
+        <td>
+            Modification to available tools or data collection workflow will affect no more than 1 module
+        </td>
+        <td>
+            (Would, High)
         </td>
         <td>
             .
