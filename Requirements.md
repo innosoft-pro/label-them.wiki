@@ -67,8 +67,8 @@ In order to have traceability between our business goals and quality attributes,
 we analyzed the business goals of *LabelThem* project, transferring them to 
 engineering objectives and mapping them on quality attributes. For each quality attribute 
 we came up with quality attribute scenarios, prioritized them (first value is 
-a business priority – how does this goal important from a business perspective, 
-and the second one is a development priority – how critical is it to implement 
+a business priority – how important this goal is from a business perspective, 
+and the second one is a development priority – how critical it is to implement 
 this engineering objective in relation to the whole system). After that, we came 
 up with architecture tactics ([Paul Clements, Felix Bachmann, Len Bass, et al., 
 *Documenting Software Architecture*, 2011, p.89](https://www.amazon.com/Documenting-Software-Architectures-Views-Beyond/dp/0321552687)), 
