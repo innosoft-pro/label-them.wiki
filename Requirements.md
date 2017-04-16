@@ -17,7 +17,7 @@ The system shall allow users to add parameters to the labeled object | 14. Recei
 The system shall allow user to configure the location of a dataset | 19. Configure dataset location
 The system shall be able to use images from a remote dataset by accepting URL's as images sources | 20. Receive data from a remote server <br> 21. Present an image from a remote source
 The system shall allow users to specify classes and parameters for a job | 22. Specify classes / parameters for a job <br> 23. Save data on the remote server
-The system shall allow user to modify the scale of the image | 24. Handle clicks on increase / decrease scale buttons <br> 25. Increase / decrease images scale <br> 26. Invalidate graphical representation of the markup according to the current scale of the image
+The system shall allow users to modify the scale of the image | 24. Handle clicks on increase / decrease scale buttons <br> 25. Increase / decrease images scale <br> 26. Invalidate graphical representation of the markup according to the current scale of the image
 The system shall allow users to select labeled object to modify / delete | 27. Handle the selection of the labelled object
 The system shall allow users to modify class of the labeled object | 28. Delete saved users selection of a class for the labelled object <br> 29. Handle user's selection of a class <br> 30. Save users selection of a class
 The system shall allow users to modify parameters of the labeled object | 31. Delete saved users selection of parameters for the labelled object <br> 32. Handle user's selection of parameters <br> 33. Save users selection parameters
