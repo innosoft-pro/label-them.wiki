@@ -98,10 +98,10 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="5">
+        <td rowspan="6">
             Reduce cost of dataset preparation
         </td>
-        <td rowspan="3">
+        <td rowspan="4">
             Minimize time to markup an image
         </td>       
         <td>
@@ -114,7 +114,7 @@ The resulting table is presented below:
             (Must, Low)
         </td>
         <td>
-            .
+            Maintain task model
         </td>
     </tr>
     <tr>     
@@ -128,21 +128,26 @@ The resulting table is presented below:
             (Would, Medium)
         </td>
         <td>
-            .
+            Mantain records of previous markup actions
+        </td>
+    </tr>
+    <tr>     
+        <td rowspan="2">
+            Time Behaviour
+        </td>
+        <td rowspan="2">
+            Systems webpage on which images can be labelled should opened on local host in less than 1 second
+        </td>
+        <td rowspan="2">
+            (Should, Medium)
+        </td>
+        <td>
+            Reduce overhead
         </td>
     </tr>
     <tr>     
         <td>
-            Time Behaviour
-        </td>
-        <td>
-            Systems webpage on which images can be labelled should opened on local host in less than 1 second
-        </td>
-        <td>
-            (Should, Medium)
-        </td>
-        <td>
-            .
+            Improve resource efficiency
         </td>
     </tr> 
     <tr>
@@ -284,7 +289,7 @@ The resulting table is presented below:
             (Must, Low)
         </td>
         <td>
-            .
+            Maintain task model
         </td>
     </tr>
     <tr>
