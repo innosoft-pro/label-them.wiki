@@ -11,16 +11,16 @@ Shall Statement | Functional Responsibility
 --------------- | -------------------------
 The system shall present users with an image to be labeled | 1. Present an image from the specified source
 The system shall allow users to draw polygons on the image | 2. Handle сlicks on the image <br> 3. Save points coordinates <br> 4. Display / Invalidate graphical representation of the markup according to the coordinates of currently saved points
-The system shall allow users to assign a class to the labelled object | 5. Receive data from a remote server <br> 6. Parse JSON with classes <br> 7. Display classes specified for the job <br> 8. Handle user's selection of a class <br> 9. Save users selection of a class
+The system shall allow users to assign a class to the labelled object | 5. Receive data from a remote server <br> 6. Parse JSON with classes <br> 7. Display classes specified for the job <br> 8. Handle users selection of a class <br> 9. Save users selection of a class
 The system shall allow users to modify points of the labelled object | 10. Handle clicks on saved points over the image <br> 11. Delete saved points <br> 12. Save points coordinates <br> 13. Invalidate graphical representation of the markup according to the coordinates of currently saved points
-The system shall allow users to add parameters to the labelled object | 14. Receive data from a remote server <br> 15. Parse JSON with parameters <br> 16. Display parameters specified for the job <br> 17. Handle user's selection of parameters <br> 18. Save users selection of parameters
+The system shall allow users to add parameters to the labelled object | 14. Receive data from a remote server <br> 15. Parse JSON with parameters <br> 16. Display parameters specified for the job <br> 17. Handle users selection of parameters <br> 18. Save users selection of parameters
 The system shall allow user to configure the location of a dataset | 19. Configure dataset location
 The system shall be able to use images from a remote dataset by accepting URL's as images sources | 20. Receive data from a remote server <br> 21. Present an image from a remote source
 The system shall allow users to specify classes and parameters for a job | 22. Specify classes / parameters for a job <br> 23. Save data on the remote server
 The system shall allow users to modify the scale of the image | 24. Handle clicks on increase / decrease scale buttons <br> 25. Increase / decrease images scale <br> 26. Invalidate graphical representation of the markup according to the current scale of the image
 The system shall allow users to select labeled object to modify / delete | 27. Handle the selection of the labelled object
-The system shall allow users to modify class of the labeled object | 28. Delete saved users selection of a class for the labelled object <br> 29. Handle user's selection of a class <br> 30. Save users selection of a class
-The system shall allow users to modify parameters of the labeled object | 31. Delete saved users selection of parameters for the labelled object <br> 32. Handle user's selection of parameters <br> 33. Save users selection parameters
+The system shall allow users to modify class of the labeled object | 28. Delete saved users selection of a class for the labelled object <br> 29. Handle users selection of a class <br> 30. Save users selection of a class
+The system shall allow users to modify parameters of the labeled object | 31. Delete saved users selection of parameters for the labelled object <br> 32. Handle users selection of parameters <br> 33. Save users selection of parameters
 The system shall allow users to delete selected labeled object | 34. Delete saved points <br> 35. Invalidate graphical representation of the markup according to the coordinates of currently saved points <br> 36. Delete saved users selection of a class for the labelled object <br>  37. Delete saved users selection of parameters for the labelled object
 The system shall allow users to export markup as JSON | 38. Generate a JSON with currently saved markup data (points, classes, parameters for all objects labelled on the image, markup quality, and identification data of the user who performed image markup) <br> 39. Handle requests to GET markup data from the system
 The system shall allow user to modify brightness of the image | 40. Increase / Decrease brightness of the image
@@ -300,7 +300,7 @@ The resulting table is presented below:
             Modularity
         </td>
         <td rowspan="5">
-            Modification to available tools or data collection workflow will affect no more than 2 modules
+            Modification of available tools or data collection workflow will affect no more than 4 modules
         </td>
         <td rowspan="5">
             (Would, High)
