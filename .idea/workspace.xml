@@ -34,8 +34,8 @@
         <entry file="file://$PROJECT_DIR$/Requirements.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="4364">
-                <caret line="302" column="27" lean-forward="false" selection-start-line="302" selection-start-column="27" selection-end-line="302" selection-end-column="27" />
+              <first_editor relative-caret-position="345">
+                <caret line="29" column="173" lean-forward="false" selection-start-line="29" selection-start-column="173" selection-end-line="29" selection-end-column="173" />
                 <folding />
               </first_editor>
               <second_editor />
@@ -217,7 +217,7 @@
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="54199000" />
+    <option name="totallyTimeSpent" value="54851000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="0" y="-1" width="1920" height="1053" extended-state="6" />
@@ -378,7 +378,6 @@
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="300">
           <caret line="20" column="0" lean-forward="true" selection-start-line="20" selection-start-column="0" selection-end-line="20" selection-end-column="0" />
-          <folding />
         </state>
       </provider>
     </entry>
@@ -508,7 +507,6 @@
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="300">
           <caret line="20" column="0" lean-forward="false" selection-start-line="20" selection-start-column="0" selection-end-line="20" selection-end-column="0" />
-          <folding />
         </state>
       </provider>
     </entry>
@@ -858,8 +856,8 @@
     <entry file="file://$PROJECT_DIR$/Requirements.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="4364">
-            <caret line="302" column="27" lean-forward="false" selection-start-line="302" selection-start-column="27" selection-end-line="302" selection-end-column="27" />
+          <first_editor relative-caret-position="345">
+            <caret line="29" column="173" lean-forward="false" selection-start-line="29" selection-start-column="173" selection-end-line="29" selection-end-column="173" />
             <folding />
           </first_editor>
           <second_editor />
