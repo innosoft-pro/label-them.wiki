@@ -170,12 +170,12 @@ The resulting table is presented below:
         <td rowspan="3">
             Fault Tolerance
         </td>
-        <td rowspan="3">
-            The system should be designed in a way that assures availability of a proper notification in case of 
-            arriving events’ overload (i.e. the responses are processed)
+        <td>
+            If the backend crashes because of the arriving events overload, this fault should be detected 
+            in less than 60 seconds
         </td>
-        <td rowspan="3">
-            (Should, High)
+        <td>
+            (Should, Medium)
         </td>
         <td>
             Ping/echo
@@ -183,10 +183,23 @@ The resulting table is presented below:
     </tr>
     <tr>
         <td>
+            In case of detection of the fault of backend crashing because of the arriving events overload, 
+            a notification to a user should appear in less than 10 seconds after the fault was detected
+        </td>
+        <td>
+            (Should, Medium)
+        </td>
+        <td>
             Exception handling
         </td>
     </tr>
     <tr>
+        <td>
+            The front-end of the system should not crash in case of the fault of backend crashing because of the arriving events overload
+        </td>
+        <td>
+            (Should, High)
+        </td>
         <td>
             Removal from service
         </td>
