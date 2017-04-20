@@ -98,10 +98,10 @@ The resulting table is presented below:
         </th>
     </tr>
     <tr>
-        <td rowspan="8">
+        <td rowspan="9">
             Reduce cost of dataset preparation
         </td>
-        <td rowspan="3">
+        <td rowspan="4">
             Minimize time to markup an image
         </td>       
         <td>
@@ -144,7 +144,22 @@ The resulting table is presented below:
         <td>
             Improve resource efficiency
         </td>
-    </tr> 
+    </tr>
+    <tr>  
+        <td>
+            Learnability
+        </td>
+        <td>
+            A user should understand the basic workflow of the system after acquiainting with a user tutorial for 
+            not more than 15 minutes 
+        </td>
+        <td>
+            (Must, Low)
+        </td>
+        <td>
+            Maintain task model
+        </td>
+    </tr>
     <tr>
         <td>
             Minimize system setup time   
@@ -220,7 +235,7 @@ The resulting table is presented below:
         <td>
            Tailor Interface
         </td>
-    </tr> 
+    </tr>
     <tr>
         <td rowspan="2">
             Increase markup quality
@@ -340,27 +355,6 @@ The resulting table is presented below:
     <tr>
         <td>
             Defer binding (Publish-subscribe)
-        </td>
-    </tr>
-    <tr>
-        <td>
-            Ease of systems usage
-        </td>
-        <td>
-            Image markup workflow should be trivial to the user
-        </td>       
-        <td>
-            Learnability
-        </td>
-        <td>
-            A user should understand the basic workflow of the system after acquiainting with a user tutorial for 
-            not more than 15 minutes 
-        </td>
-        <td>
-            (Must, Low)
-        </td>
-        <td>
-            Maintain task model
         </td>
     </tr>
 </table>
