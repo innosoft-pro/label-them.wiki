@@ -38,7 +38,7 @@ we can think about quality attributes, which will shape the architecture.
 
 For quality attributes, we are going to use [ISO 25010 Quality Model](http://iso25000.com/index.php/en/iso-25000-standards/iso-25010) 
 as a basis for defining quality attributes.
-As *labelThem* project goals include minimization of cost of dataset preparation,
+As *LabelThem* project goals include minimization of cost of dataset preparation,
 increase markup quality, providing quick on demand dataset preparation, 
 and providing a universal (configurable for different jobs) tool for images markup, 
 we will focus on the following quality attributes and sub-characteristics 
