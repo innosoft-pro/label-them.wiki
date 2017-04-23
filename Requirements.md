@@ -43,8 +43,8 @@ increase markup quality, providing quick on demand dataset preparation,
 and providing a universal (configurable for different jobs) tool for images markup, 
 we will focus on the following quality attributes and sub-characteristics 
 during the design and development of our application:
-* Usability (Operability, Learnabiliy, Accessability, User Error Protection)
-* Performance Efficiecny (Time Behaviour)
+* Usability (Operability, Learnability, Accessibility, User Error Protection)
+* Performance Efficiency (Time Behaviour)
 * Reliability (Fault Tolerance)
 * Maintainability (Testability, Modifiability, Reusability, Analyzability)
 * Functional Suitability (Functional Correctness)
@@ -53,7 +53,7 @@ during the design and development of our application:
 * Security (Authenticity, Confidentiality)
 * Compatibility (Interoperability)
 
-[//]: # (Usability: Operability, Learnabiliy, Accessability, User Error Protection)
+[//]: # (Usability: Operability, Learnability, Accessibility, User Error Protection)
 [//]: # (Performance Efficiecny: Time Behaviour)
 [//]: # (Reliability: Fault Tolerance, Maturity)
 [//]: # (Maintainability: Testability, Modifiability, Reusability, Analyzability)
