@@ -221,7 +221,7 @@ The resulting table is presented below:
     </tr>
     <tr>
         <td>
-            Replace labor with automation by supporting integration with third-party claffificators
+            Replace labor with automation by supporting integration with third-party classificators
         </td>       
         <td>
             Interoperability
