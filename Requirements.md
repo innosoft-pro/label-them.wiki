@@ -150,7 +150,7 @@ The resulting table is presented below:
             Learnability
         </td>
         <td>
-            A user should understand the basic workflow of the system after acquiainting with a user tutorial for 
+            A user should understand the basic workflow of the system after acquainting with a user tutorial for 
             not more than 15 minutes 
         </td>
         <td>
