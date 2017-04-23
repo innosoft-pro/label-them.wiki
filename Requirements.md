@@ -303,7 +303,7 @@ The resulting table is presented below:
             Improve Innosoft company's reputation
         </td>
         <td rowspan="7">
-            Improve open-source community involvement in project development
+            Increase open-source community involvement in project development
         </td>       
         <td rowspan="2">
             Testability
