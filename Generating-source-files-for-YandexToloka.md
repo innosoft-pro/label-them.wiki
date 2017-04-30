@@ -46,6 +46,6 @@ and execute the following commands:
 (to build systems minified and concatenated file)
 
 The source files that are needed to run the system on Yandex Toloka crowdsourcing platform are:
-1) `<directory address>``/front/main.html`
-2) `<directory address>``/build/app.js`
-3) `<directory address>``/build/css/concat.min.css`
+1) `/front/main.html`
+2) `/build/app.js`
+3) `/build/css/concat.min.css`
