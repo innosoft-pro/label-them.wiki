@@ -102,6 +102,8 @@ The next step is to connect Yandex Disk where your data will be hosted.
 
 5. Click save and make sure that a folder with a given name was created on Yandex Disk
 
+[![disk_folder.png](https://s17.postimg.org/an6b079xb/disk_folder.png)](https://postimg.org/image/6qsz47oxn/)
+
 6. Upload your data to the newly created folder. Keep in mind that this folder **should not contain any subfolders**
 
 The next step is to [add a new pool](#adding-a-pool)
@@ -130,4 +132,4 @@ The next step is to [connect the data on Yandex Disk with newly created pool](#g
 
 TSV file is required to connect the data that you uploaded to the folder on Yandex Disk with the pool used by the task.
 
-To generate a TSV file, we provide a script in Python (the script is tested with Python 2.7). To use the script, you need to specify the location of your data folder and the location of your JSON file with parameters. Note that each time you modify the data or modify the parameters, you will need to re-run the script and create a new pool. 
+To generate a TSV file, we provide a script in Python (the script is tested with Python 2.7). To use the script, you need to specify the location of your data folder and the location of your JSON file with parameters. Note that each time you modify the data or modify the parameters, you will need to re-run the script and create a new pool.
