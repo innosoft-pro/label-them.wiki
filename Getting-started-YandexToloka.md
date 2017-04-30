@@ -25,3 +25,4 @@ There are two types of users in Yandex Toloka - Performers and Crowdsourcers. Pe
 Now since you have an account on Toloka it is time to create the task and deploy LabelThem.
 
 1. Click on "Create project".
+[[https://github.com/innosoft-pro/label-them/blob/master/front/img/arrows_redo_icon.png|alt=octocat]]
