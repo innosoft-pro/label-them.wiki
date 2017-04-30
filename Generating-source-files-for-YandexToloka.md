@@ -5,7 +5,7 @@
 This guide will walk you through the process of generation of the newest version of *LabelThem* source files, needed
 to run the system on Yandex Toloka crowdsourcing platform.
 
-## Prerequisites
+## System prerequisites
 
 In order to get started, you'll need to install [NodeJS runtime](https://nodejs.org/en/),
 [Bower package manager](https://bower.io/#install-bower)
