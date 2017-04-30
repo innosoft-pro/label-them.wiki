@@ -6,3 +6,4 @@ LabelThem is an online markup tool aimed at building image datasets for computer
 
 ## Important Notice
 At the moment LabelThem works only with [Yandex.Toloka crowdsourcing system](https://toloka.yandex.ru/) in [Chromium Browser](http://www.chromium.org/Home).
+
