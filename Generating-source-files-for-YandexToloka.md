@@ -12,7 +12,7 @@ In order to get started, you'll need to install [NodeJS runtime](https://nodejs.
 and [Grunt's command line interface (CLI)](https://gruntjs.com/getting-started) globally.
 You may need to use `sudo` (for OSX, *nix, BSD etc) or run your command shell as Administrator (for Windows) to do this.
 
-## Retrieving source files
+## Retrieving LabelThem source code
 
 In order to have the code of the project on your machine you need to clone the repository and switch to the branch
 `develop-toloka`.
