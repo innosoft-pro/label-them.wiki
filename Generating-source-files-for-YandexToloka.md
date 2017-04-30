@@ -37,7 +37,7 @@ is available in the directory which you have selected on step 1.
 
 In order to generate source files needed to run the system on Yandex Toloka crowdsourcing platform you need to
 [open a directory, which contains *LabelThem* system source code, configured to work on Yandex Toloka
-crowdsourcing platform, in terminal (command shell on Windows)](#retrieving-source-files),
+crowdsourcing platform, in a terminal (command shell on Windows)](#retrieving-source-files),
 and execute the following commands:
 1) `bower update` // to download libraries used by the system
 2) `npm install grunt-contrib-cssmin --save-dev` // to install css minification plugin
