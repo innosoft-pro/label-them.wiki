@@ -1,3 +1,11 @@
+# Request 
+    GET /api/v1/assignments?sort=id&limit=10
+    Host: https://toloka.yandex.ru
+    Authorization: OAuth <OAuth-token>
+
+### Request Example
+https://toloka.yandex.ru/api/v1/assignments?pool_id=23086&sort=id&limit=10
+
 # Response Structure
 
 ### items
