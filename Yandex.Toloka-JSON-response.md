@@ -19,8 +19,11 @@ List of solutions provided by Toloka users.
 
 ### result
 JSON which contains list of **dataEntites** - labelled polygons with parameters for a particular task.  
+
 **jsonPoints** - coordinates for each point of the polygon.
+
 **jsonParams** - parameters of the polygon.
+
 # Response Example
 
     {
