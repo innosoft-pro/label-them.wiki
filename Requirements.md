@@ -30,6 +30,7 @@ The system shall run multiple jobs on one instance of itself | 52. Select / add 
 The system shall allow users to markup areas on the image by scribbling on them | 53. Handle scribbling over the image <br> 54. Convert scribbled area into a polygon <br> 55. Save points coordinates <br> 56. Invalidate graphical representation of the markup according to the coordinates of currently saved points
 The system shall check the quality of images markup | 57. Convert marked-up image into quality checker-receivable format <br> 58. Check the quality of the markup <br> 59. Save information about the quality of the image
 The system shall support user authorization | 60. Register a user in the system <br> 61. Log in a user in the system <br> 62. Log out the user from the system
+The system shall allow users to undo previous points addition / modification | 63. Handle clicks on the undo button <br> 64. Save actions history <br> 65. Display actions history <br> 66. Handle clicks on the records in the actions history <br> 67. Delete saved points <br> 68. Invalidate graphical representation of the markup according to the coordinates of currently saved points
 
 After defining the scope of the system in terms of functional requirements, 
 we can think about quality attributes, which will shape the architecture.
