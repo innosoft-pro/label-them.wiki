@@ -55,7 +55,7 @@ JSON which contains list of **dataEntites** - labelled polygons with parameters 
           "solutions": [
             {
               "output_values": {
-                "result": "{"dataEntities":[{"points":[{"x":253,"y":224},{"x":426,"y":175},{"x":549,"y":272},{"x":241,"y":356},{"x":188,"y":338},{"x":119,"y":194},{"x":136,"y":155},{"x":208,"y":147},{"x":288,"y":128},{"x":297,"y":148}],"parameters":{}},{"points":[{"x":541,"y":285},{"x":716,"y":159},{"x":846,"y":221},{"x":921,"y":360},{"x":817,"y":416},{"x":580,"y":472},{"x":414,"y":454},{"x":375,"y":208},{"x":416,"y":114},{"x":471,"y":133},{"x":502,"y":188},{"x":506,"y":247}],"parameters":{"class":"class 1","is occluded":true}},{"points":[{"x":104,"y":123},{"x":223,"y":69},{"x":309,"y":83},{"x":271,"y":263},{"x":201,"y":295},{"x":120,"y":262},{"x":35,"y":161},{"x":32,"y":138},{"x":75,"y":59}],"parameters":{"is occluded":true,"select an option of another kind":"option B-2 name"}}]}"
+                "result": "[{""points"":[[167,70],[249,72],[252,114],[161,128]],""parameters"":{""class"":""class 1"",""is occluded"":true}},{""points"":[[106,195],[168,172],[188,202],[98,228]],""parameters"":{""class"":""class N""}}]"
               }
             }
           ],
