@@ -13,7 +13,7 @@ We will start by creating an account in Toloka. If you already have an account p
 
 There are two types of users in Yandex Toloka - Performers and Crowdsourcers. Performers are your labor forces responsible for completing the tasks and crowdsourcers are the ones who post the tasks. Since we want to host a task we will create a crowdsourcer account.
 
-1. Go to [Yandex Toloka](https://toloka.yandex.com/) and click on "Crowdsourcers" at the top. **NOTE:** Yandex Toloka provides a sandbox version where you are able to test and verify your projects. We suggest you start there first and the transfer your project to the production environment. Link to [Yandex Toloka Sandbox](https://sandbox.toloka.yandex.com/).
+1. Go to [Yandex Toloka](https://toloka.yandex.com/) and click on "Crowdsourcers" at the top. **NOTE:** Yandex Toloka provides a sandbox version where you are able to test and verify your projects. We suggest you start there first and the transfer your project to the production environment later. Link to [Yandex Toloka Sandbox](https://sandbox.toloka.yandex.com/).
 
 2. Click on "Register". You can sign in if you already have a Yandex account, otherwise, click on "Create account" and complete the account registration process. After that you will be automatically taken to Toloka Sign-up page.   
 
@@ -134,7 +134,7 @@ TSV file is required to connect the data that you uploaded to the folder on Yand
 
 To generate a TSV file, we provide a script in Python (the script is tested with Python 2.7 and Python 3.5). To use the script, you need to specify the location of your data folder and the location of your JSON file with parameters. Note that each time you modify the data or modify the parameters, you will need to re-run the script and create a new pool.
 
-**NOTE:** The scripts supports only lating letters and names.
+**NOTE:** The scripts supports only latin letters and names.
 
 Next, we will walk you through the process of setting up the tsv file and uploading it to Yandex Toloka.
 
@@ -154,7 +154,7 @@ A sample call of the script may look as follows:
 
 This script will generate a ```tasks.tsv``` file in the folder from which it was executed.
 
-2. Uploading the TSV. Navigate to [```Projects```](https://sandbox.toloka.yandex.ru/en/requester) tab in Yandex Toloka and select your project
+2. Uploading the TSV. Navigate to [```Projects```](https://toloka.yandex.ru/en/requester) tab in Yandex Toloka and select your project
 
 3. Select a pool or [create a new one](adding-a-pool)
 
@@ -172,7 +172,9 @@ This script will generate a ```tasks.tsv``` file in the folder from which it was
 
 [![pool_preview.png](https://s17.postimg.org/cfe90r8ov/pool_preview.png)](https://postimg.org/image/bpvgoe857/)
 
-7. Now you are ready to run your first task! Simply click on Play button in the pool view and your task will be available to user in Yandex Toloka!
+7. Now you are ready to run your first task! Simply click on Play button in the pool view and your task will be available to users in Yandex Toloka!
+
+**NOTE:** Keep in mind that if a user starts a task and then abandons it without completion before running out of time, this task becomes active for that user for the remainder of the time. In case you decide to make the task unavailable (e.g. by closing an active pool), this task will still be accessible by users, who have this task as active.
 
 8. If you want to download the results, click on "Download results" button in the upper right corner and select which field to include
 
