@@ -36,6 +36,8 @@ To select a region of an image you need to
 
 5. Now in the panel on the right assign a class and configure attributes
 
-[![annotation_params.png](https://s23.postimg.org/uixt1d83f/annotation_params.png)](https://postimg.org/image/6ryfj97w7/)
+<img src="https://s23.postimg.org/uixt1d83f/annotation_params.png" alt="annotation_params.png" width="50%">
+
+<!-- [![annotation_params.png](https://s23.postimg.org/uixt1d83f/annotation_params.png)](https://postimg.org/image/6ryfj97w7/) -->
 
 6. You can edit these params later by selecting a Hand tool from the panel on the left and selecting a polygon of interest
