@@ -24,6 +24,7 @@ To select a region of an image you need to
 [![add_points.png](https://s18.postimg.org/a3cjnlkuh/add_points.png)](https://postimg.org/image/6jqlxsi4l/)
 
 **HINT:** you can use Ctrl+Z to remove an accidentally added point. Similarly, press Ctrl+Shift+Z to re-add a previously removed point.
+
 **HINT:** right-click on the image to cancel the current polygon.
 
 3. Once you are done contouring an object on the image, close the polygon by clicking on the start point. The polygon will be added to the image.
