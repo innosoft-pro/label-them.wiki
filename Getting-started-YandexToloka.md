@@ -70,6 +70,8 @@ Now since you have an account on Toloka it is time to create the task and deploy
 
 **NOTE:** We assume that you have already gone through the process of building the application. If you have not, please refer [to this guide first](https://github.com/innosoft-pro/label-them/wiki/Generating-source-files-for-YandexToloka).
 
+**NOTE:** You can also download the source files that are needed to run the system on Yandex Toloka crowdsourcing platform (`main.html`, `app.js`, and `concat.min.css`) from the ["releases" repository page](https://github.com/innosoft-pro/label-them/releases).
+
 [![html.png](https://s28.postimg.org/6kbz4q7wt/html.png)](https://postimg.org/image/agpb0psw9/)
 
 8. Similarly, replace the contents of ```js``` field with the contents of ```app.js``` file located in ```PROJECT_ROOT\build``` folder and the contents of ```css``` field with the contents of ```concat.min.css``` located in ```PROJECT_ROOT\build\css``` folder
