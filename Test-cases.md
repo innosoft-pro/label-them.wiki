@@ -24,10 +24,10 @@ Test cases include:
 1.2. left click on the 100, 200 pixel of the image  
 1.3. left click on the 200, 100 pixel of the image  
 1.4. left click on the 100, 100 pixel of the image  
-2. Select object class “Brown bear”  
-3. Check “is scary” boolean parameter  
+2. Select object class “class 1”  
+3. Check “is occluded” boolean parameter  
 4. Click save button  
-5. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+5. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true}}]`
 
 ### Case 2
 **Automated saving of results (Case 1 without clicking on save button)**
@@ -38,9 +38,9 @@ Test cases include:
 1.2. left click on the 100, 200 pixel of the image  
 1.3. left click on the 200, 100 pixel of the image  
 1.4. left click on the 100, 100 pixel of the image  
-2. Select object class “Brown bear”  
-3. Check “is scary” boolean parameter  
-4. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+2. Select object class “class 1”  
+3. Check “is occluded” boolean parameter  
+4. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true}}]`
 
 ### Case 3
 **Polygons selection and modification of classes and parameters of the selected polygon**
@@ -51,23 +51,23 @@ Test cases include:
 1.2. left click on the 100, 200 pixel of the image  
 1.3. left click on the 200, 100 pixel of the image  
 1.4. left click on the 100, 100 pixel of the image  
-2. Select object class “Brown bear”  
-3. Check “is scary” boolean parameter  
+2. Select object class “class 1”  
+3. Check “is occluded” boolean parameter  
 4. Label {(300, 300), (300, 400), (400, 300)} polygon.  
 4.1. left click on the 300, 300 pixel of the image  
 4.2. left click on the 300, 400 pixel of the image  
 4.3. left click on the 400, 300 pixel of the image  
 4.4. left click on the 300, 300 pixel of the image  
-5. Select object class “Grizzly”  
-6. Make sure “is scary” boolean parameter is NOT checked  
+5. Select object class “class 1”  
+6. Make sure “is occluded” boolean parameter is NOT checked  
 7. Select “Hand” tool  
 8. Left click on the image on (120, 120) point  
-9. Uncheck “is scary” boolean parameter  
+9. Uncheck “is occluded” boolean parameter  
 10. Left click on the image on (320, 320) point  
-11. Change object class selection from ”Grizzly” to “Brown bear”  
-12. Check “is scary” boolean parameter  
+11. Change object class selection from ”class 1” to “class 1”  
+12. Check “is occluded” boolean parameter  
 13. Click save button  
-14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":false}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":false}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true}}]`
 
 ### Case 4
 **Undoing points addition during objects markup**
@@ -111,29 +111,29 @@ Test cases include:
 1.2. left click on the 100, 200 pixel of the image  
 1.3. left click on the 200, 100 pixel of the image  
 1.4. left click on the 100, 100 pixel of the image  
-2. Select object class “Brown bear”  
-3. Check “is scary” boolean parameter  
+2. Select object class “class 1”  
+3. Check “is occluded” boolean parameter  
 4. Label {(300, 300), (300, 400), (400, 300)} polygon.  
 4.1. left click on the 300, 300 pixel of the image  
 4.2. left click on the 300, 400 pixel of the image  
 4.3. left click on the 400, 300 pixel of the image  
 4.4. left click on the 300, 300 pixel of the image  
-5. Select object class “Grizzly”  
-6. Make sure “is scary” boolean parameter is NOT checked  
+5. Select object class “class 1”  
+6. Make sure “is occluded” boolean parameter is NOT checked  
 7. Label {(50, 50), (50, 75), (75, 50)} polygon.  
 7.1. left click on the 50, 50 pixel of the image  
 7.2. left click on the 50, 75 pixel of the image  
 7.3. left click on the 75, 50 pixel of the image  
 7.4. left click on the 50, 50 pixel of the image  
-8. Select object class “Grizzly”  
-9. Check “is scary” boolean parameter  
+8. Select object class “class 1”  
+9. Check “is occluded” boolean parameter  
 10. Select “Hand” tool  
 11. Left click on the image on (320, 320) point  
 12. Click [Delete] button  
 11. Left click on the image on (55, 55) point  
 12. Click [Backspace] button  
 13. Click save button  
-14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true}}]`
 
 ### Case 7
 **Cancelling the markup of the current object**
@@ -226,8 +226,8 @@ Test cases include:
 2.3. left click on the 200, 100 pixel of the image  
 2.4. left click on the 100, 100 pixel of the image  
 3. Check that historyRow0 DOM element exists and contains a string “Polygon was added and assigned an id 0”  
-4. Select object class “Class 0”  
-5. Check that historyRow1 DOM element exists and contains a string “Class of polygon 0 was changed to Class 0”  
+4. Select object class “class 1”  
+5. Check that historyRow1 DOM element exists and contains a string “Class of polygon 0 was changed to class 1”  
 6. Check “is occluded” boolean parameter  
 7. Check that historyRow2 DOM element exists and contains a string “Parameter is occluded of polygon 0 was changed to true”  
 8. Select “option 1 name” option of “select an option” select parameter  
@@ -243,10 +243,10 @@ Test cases include:
 14. Click [Delete] button  
 15. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
 17. Left click on the image on (320, 320) point  
-18. Select object class “Class 0”  
-19. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to Class 0”  
+18. Select object class “class 1”  
+19. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 1”  
 20. Compare returned JSON markup to 
-`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 0\"}}]`  
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 1\"}}]`  
 21. Click “Undo” button (#delete-row)  
 22. Check that historyRow6 DOM element does not exist  
 23. Compare returned JSON markup to 
@@ -254,41 +254,41 @@ Test cases include:
 24. Click “Undo” button (#delete-row)  
 25. Check that historyRow5 DOM element does not exist  
 26. Compare returned JSON markup to 
-`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
 27. Click “Undo” button (#delete-row)  
 28. Check that historyRow4 DOM element does not exist  
 29. Compare returned JSON markup to 
-`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}]`  
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}]`  
 30. Click “Undo” button (#delete-row)  
 31. Check that historyRow3 DOM element does not exist  
 32. Compare returned JSON markup to 
-`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true}}]`  
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true}}]`  
 33. Click “Redo” button (#add-row)  
 34. Check that historyRow3 DOM element exists and contains a string “Parameter select an option of polygon 0 was changed to option 1 name”  
 35. Compare returned JSON markup to 
-`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}]`  
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}]`  
 36. Click “Redo” button (#add-row)  
 37. Check that historyRow4 DOM element exists and contains a string “Polygon was added and assigned an id 1”  
 38. Compare returned JSON markup to 
-`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"class 1\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
 39. Click “Redo” button (#add-row)  
 40. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
 41. Compare returned JSON markup to 
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
 42. Click “Redo” button (#add-row)  
-43. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to Class 0”  
+43. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 1”  
 44. Compare returned JSON markup to 
-`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 0\"}}]`  
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 1\"}}]`  
 45. Click “Undo” button (#delete-row)  
 46. Check that historyRow6 DOM element does not exist  
 47. Compare returned JSON markup to 
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`
 48. Check that #delete-row DOM element does not contain class “disabled”  
 49. Left click on the image on (320, 320) point // “Hand” tool is still selected at this point  
-50. Select object class “Class 1”  
-51. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to Class 1”  
+50. Select object class “class 1”  
+51. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 1”  
 52. Compare returned JSON markup to 
-`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 1\"}}]`  
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 1\"}}]`  
 53. Check that #delete-row DOM element does contain class “disabled”
 
 ### Case 12
