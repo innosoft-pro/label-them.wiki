@@ -305,13 +305,13 @@ Test cases include:
 5.3. left click on the 200, 100 pixel of the image  
 5.4. left click on the 100, 100 pixel of the image  
 6. Check that historyRow0 DOM element exists and contains a string returned by language.english().polygonWasAddedAndAssignedAnId  
-7. Call selectLanguage(language.russian()); method  
+7. Select "russian" option in #language-selection-select select  
 8. Check that activeLanguage.getLanguageName() returns “russian”  
 9. Check that #messagespace DOM element contains either a string returned by language.russian().markupImageWithToolsNotificationString, or a string returned by language.russian().notTheFullImageWillBeShownNotificationString  
 10. Check that #label-parameters-block-title DOM element contains a string returned by language.russian().labelParameters  
 11. Check that #history-block-title DOM element contains a string returned by language.russian().history  
 12. Check that historyRow0 DOM element exists and contains a string returned by language.russian().polygonWasAddedAndAssignedAnId  
-13. Call selectLanguage(language.english()); method  
+13. Select "english" option in #language-selection-select select  
 14. Check that activeLanguage.getLanguageName() returns “english”  
 15. Check that #messagespace DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
 16. Check that #label-parameters-block-title DOM element contains a string returned by language.english().labelParameters  
