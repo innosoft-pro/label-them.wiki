@@ -1,6 +1,6 @@
-##Configuring testing environment 
+## Configuring testing environment 
 
-1. Open a directory, which contains LabelThem system source code in a terminal (command shell on Windows), and execute the following command: `npm install webdriverio`
+1. Open a directory which contains LabelThem system source code in a terminal (command shell on Windows), and execute the following command: `npm install webdriverio`
 
 2. Then execute `./node_modules/.bin/wdio config` command
 
@@ -51,3 +51,21 @@
 6. Download chromedriver
 
     [https://sites.google.com/a/chromium.org/chromedriver/downloads](https://sites.google.com/a/chromium.org/chromedriver/downloads)
+
+## Running tests
+
+1. Start selenium standalone server.
+
+    Open a directory which contains LabelThem system source code in a terminal (command shell on Windows), and execute the following command `java -jar -Dwebdriver.chrome.driver=./chromedriver selenium-server-standalone-3.4.0.jar` (on unix-based operating systems, e.g. Linux Mint or Mac OS)
+
+    If you are using windows operating system, execute `java -jar -Dwebdriver.chrome.driver=./chromedriver.exe selenium-server-standalone-3.4.0.jar` instead.
+
+    **NOTE**: In the example above it is assumed that chromedriver (or chromedriver.exe on Windows OS) file is located in the root directory of the project.
+If it is not the case, change -Dwebdriver.chrome.driver=./chromedriver to -Dwebdriver.chrome.driver=”location of chromedriver on your machine”.
+
+2. Execute the test runner. 
+
+    In order to do so, execute: `./node_modules/.bin/wdio wdio.conf.js`
+
+    **NOTE:** If you encounter the notification similar to the “Page 'http://localhost:63342/...' requested without authorization, you can copy URL and open it in browser to trust it.” in IDE by JetBrains, e.g. WebStorm or IntelliJIdea, do the following.
+In your IDE go to File -> Settings -> Build, execution, development -> Debugger, and check on “Allow unsigned request”.
