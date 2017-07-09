@@ -1,3 +1,5 @@
+We will start by configuring testing environment. If you have already configured testing environment, please skip to the [instruction on how to run tests](#running-tests)
+
 ## Configuring testing environment 
 
 1. Open a directory which contains LabelThem system source code in a terminal (command shell on Windows), and execute the following command: `npm install webdriverio`
