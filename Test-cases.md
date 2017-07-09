@@ -1,20 +1,22 @@
 This page contains step-by-step descriptions of tests that check systems performance and compliance to the requirements. 
 
 Test cases include:
-Case 1: Labelling Process
-Case 2: Automated saving of results (Case 1 without clicking on save button)
-Case 3: Polygons selection and modification of classes and parameters of the selected polygon
-Case 4: Undoing points addition during objects markup
-Case 5: Redoing the addition of the cancelled point from the objects markup
-Case 6: Deletion of selected polygons
-Case 7: Cancelling the markup of the current object
-Case 8: Image brightness increase on clicking btn_brightness_high button
-Case 9: Image brightness decrease on clicking btn_brightness_low button
-Case 10: Image scaling
-Case 11: History
-Case 12: Switching between languages
 
-### Case 1: Labeling Process
+[Case 1: Labelling Process](#case-1)  
+[Case 2: Automated saving of results (Case 1 without clicking on save button)](#case-2)  
+[Case 3: Polygons selection and modification of classes and parameters of the selected polygon](#case-3)  
+[Case 4: Undoing points addition during objects markup](#case-4)  
+[Case 5: Redoing the addition of the cancelled point from the objects markup](#case-5)  
+[Case 6: Deletion of selected polygons](#case-6)  
+[Case 7: Cancelling the markup of the current object](#case-7)  
+[Case 8: Image brightness increase on clicking btn_brightness_high button](#case-8)  
+[Case 9: Image brightness decrease on clicking btn_brightness_low button](#case-9)  
+[Case 10: Image scaling](#case-10)  
+[Case 11: History](#case-11)  
+[Case 12: Switching between languages](#case-12)
+
+### Case 1
+**Labeling Process**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
@@ -27,7 +29,8 @@ Case 12: Switching between languages
 4. Click save button  
 5. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
 
-### Case 2: Automated saving of results (Case 1 without clicking on save button)
+### Case 2
+**Automated saving of results (Case 1 without clicking on save button)**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
@@ -39,7 +42,8 @@ Case 12: Switching between languages
 3. Check “is scary” boolean parameter  
 4. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
 
-### Case 3: Polygons selection and modification of classes and parameters of the selected polygon
+### Case 3
+**Polygons selection and modification of classes and parameters of the selected polygon**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
@@ -65,7 +69,8 @@ Case 12: Switching between languages
 13. Click save button  
 14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":false}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
 
-### Case 4: Undoing points addition during objects markup
+### Case 4
+**Undoing points addition during objects markup**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100), (200, 200), (150, 150)} points.  
@@ -80,7 +85,8 @@ Case 12: Switching between languages
 5. Click save button
 6. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{}}]`
 
-### Case 5: Redoing the addition of the cancelled point from the objects markup
+### Case 5
+**Redoing the addition of the cancelled point from the objects markup**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100), (200, 200), (150, 150)} points.  
@@ -96,7 +102,8 @@ Case 12: Switching between languages
 6. Click save button  
 7. Compare returned JSON markup to `[{\"points\".[[100,100],[100,200],[200,100],[200,200]],\"parameters\":{}}]`
 
-### Case 6: Deletion of selected polygons
+### Case 6
+**Deletion of selected polygons**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
@@ -128,7 +135,8 @@ Case 12: Switching between languages
 13. Click save button  
 14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
 
-### Case 7: Cancelling the markup of the current object
+### Case 7
+**Cancelling the markup of the current object**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
@@ -149,21 +157,24 @@ Case 12: Switching between languages
 13. Click save button  
 14. Compare returned JSON markup to `[{\"points\".[[100,100],[100,200],[200,100]],\"parameters\":{}},{\"points\":[[50,50],[50,75],[75,50]],\"parameters\":{}}]`
 
-### Case 8: Image brightness increase on clicking btn_brightness_high button
+### Case 8
+**Image brightness increase on clicking btn_brightness_high button**
 
 1. Measure initial brightness of the image and save it’s value  
 2. Click brightness_high button  
 3. Measure current brightness of the image once again and save it’s value  
 4. Compare initial brightness value to the current one (check that current brightness value is higher than the initial one)
 
-### Case 9: Image brightness decrease on clicking btn_brightness_low button
+### Case 9
+**Image brightness decrease on clicking btn_brightness_low button**
 
 1. Measure initial brightness of the image and save it’s value  
 2. Click brightness_low button  
 3. Measure current brightness of the image once again and save it’s value  
 4. Compare initial brightness value to the current one (check that current brightness value is lower than the initial one)
 
-### Case 10: Image scaling
+### Case 10
+**Image scaling**
 
 0. Polygon tool is selected by default  
 1. Label {(100, 100), (100, 200), (200, 100), (200, 200)} polygon.  
@@ -204,7 +215,8 @@ Case 12: Switching between languages
 16. Click save button  
 17. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100],[200,200]],\"parameters\":{}},{\"points\":[[110,110],[110,190],[190,110],[190,190]],\"parameters\":{}},{\"points\":[[120,120],[120,180],[180,120],[180,180]],\"parameters\":{}},{\"points\":[[130,130],[130,170],[170,130],[170,170]],\"parameters\":{}}]`
 
-### Case 11: History
+### Case 11
+**History**
 
 0. Polygon tool is selected by default  
 1. Check that historyRow0 DOM element does not exist  
@@ -279,7 +291,8 @@ Case 12: Switching between languages
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 1\"}}]`  
 53. Check that #delete-row DOM element does contain class “disabled”
 
-### Case 12: Switching between languages
+### Case 12
+**Switching between languages**
 
 0. Polygon tool is selected by default  
 1. Check that activeLanguage.getLanguageName() returns “english”  
