@@ -1,4 +1,4 @@
-We will start by configuring testing environment. If you have already configured testing environment, please skip it and proceed with the [instruction on how to run tests](#running-tests)
+We will start by configuring testing environment. If you have already configured testing environment, please, skip it and proceed with the [instruction on how to run tests](#running-tests)
 
 ## Configuring testing environment 
 
