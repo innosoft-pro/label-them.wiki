@@ -296,7 +296,7 @@ Test cases include:
 
 0. Polygon tool is selected by default  
 1. Check that activeLanguage.getLanguageName() returns “english”  
-2. Check that #messagespace DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
+2. Check that #message_space DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
 3. Check that #label-parameters-block-title DOM element contains a string returned by language.english().labelParameters  
 4. Check that #history-block-title DOM element contains a string returned by language.english().history  
 5. Label {(100, 100), (100, 200), (200, 100)} polygon.  
@@ -307,13 +307,13 @@ Test cases include:
 6. Check that historyRow0 DOM element exists and contains a string returned by language.english().polygonWasAddedAndAssignedAnId  
 7. Select "russian" option in #language-selection-select select  
 8. Check that activeLanguage.getLanguageName() returns “russian”  
-9. Check that #messagespace DOM element contains either a string returned by language.russian().markupImageWithToolsNotificationString, or a string returned by language.russian().notTheFullImageWillBeShownNotificationString  
+9. Check that #message_space DOM element contains either a string returned by language.russian().markupImageWithToolsNotificationString, or a string returned by language.russian().notTheFullImageWillBeShownNotificationString  
 10. Check that #label-parameters-block-title DOM element contains a string returned by language.russian().labelParameters  
 11. Check that #history-block-title DOM element contains a string returned by language.russian().history  
 12. Check that historyRow0 DOM element exists and contains a string returned by language.russian().polygonWasAddedAndAssignedAnId  
 13. Select "english" option in #language-selection-select select  
 14. Check that activeLanguage.getLanguageName() returns “english”  
-15. Check that #messagespace DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
+15. Check that #message_space DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
 16. Check that #label-parameters-block-title DOM element contains a string returned by language.english().labelParameters  
 17. Check that #history-block-title DOM element contains a string returned by language.english().history
 18. Check that historyRow0 DOM element exists and contains a string returned by language.english().polygonWasAddedAndAssignedAnId
