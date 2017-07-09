@@ -1,0 +1,290 @@
+### Case 1: Labeling Process
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 100, 100 pixel of the image  
+2. Select object class “Brown bear”  
+3. Check “is scary” boolean parameter  
+4. Click save button  
+5. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+
+### Case 2: Automated saving of results (Case 1 without clicking on save button)
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 100, 100 pixel of the image  
+2. Select object class “Brown bear”  
+3. Check “is scary” boolean parameter  
+4. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+
+### Case 3: Polygons selection and modification of classes and parameters of the selected polygon
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 100, 100 pixel of the image  
+2. Select object class “Brown bear”  
+3. Check “is scary” boolean parameter  
+4. Label {(300, 300), (300, 400), (400, 300)} polygon.  
+4.1. left click on the 300, 300 pixel of the image  
+4.2. left click on the 300, 400 pixel of the image  
+4.3. left click on the 400, 300 pixel of the image  
+4.4. left click on the 300, 300 pixel of the image  
+5. Select object class “Grizzly”  
+6. Make sure “is scary” boolean parameter is NOT checked  
+7. Select “Hand” tool  
+8. Left click on the image on (120, 120) point  
+9. Uncheck “is scary” boolean parameter  
+10. Left click on the image on (320, 320) point  
+11. Change object class selection from ”Grizzly” to “Brown bear”  
+12. Check “is scary” boolean parameter  
+13. Click save button  
+14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":false}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+
+### Case 4: Undoing points addition during objects markup
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100), (200, 200), (150, 150)} points.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 200, 200 pixel of the image  
+1.5. left click on the 150, 150 pixel of the image  
+2. Click [ctrl] + [z] // Undo addition of the latest point  
+3. Click [ctrl] + [z] // Undo addition of the latest point  
+4. left click on the 100, 100 pixel of the image  
+5. Click save button
+6. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{}}]`
+
+### Case 5: Redoing the addition of the cancelled point from the objects markup
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100), (200, 200), (150, 150)} points.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 200, 200 pixel of the image  
+1.5. left click on the 150, 150 pixel of the image  
+2. Click [Ctrl] + [z] // Undo addition of the latest point  
+3. Click [Ctrl] + [z] // Undo addition of the latest point  
+4. Click [Ctrl] + [Shift] + [z] // Redo the addition of the latest cancelled point  
+5. left click on the 100, 100 pixel of the image  
+6. Click save button  
+7. Compare returned JSON markup to `[{\"points\".[[100,100],[100,200],[200,100],[200,200]],\"parameters\":{}}]`
+
+### Case 6: Deletion of selected polygons
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 100, 100 pixel of the image  
+2. Select object class “Brown bear”  
+3. Check “is scary” boolean parameter  
+4. Label {(300, 300), (300, 400), (400, 300)} polygon.  
+4.1. left click on the 300, 300 pixel of the image  
+4.2. left click on the 300, 400 pixel of the image  
+4.3. left click on the 400, 300 pixel of the image  
+4.4. left click on the 300, 300 pixel of the image  
+5. Select object class “Grizzly”  
+6. Make sure “is scary” boolean parameter is NOT checked  
+7. Label {(50, 50), (50, 75), (75, 50)} polygon.  
+7.1. left click on the 50, 50 pixel of the image  
+7.2. left click on the 50, 75 pixel of the image  
+7.3. left click on the 75, 50 pixel of the image  
+7.4. left click on the 50, 50 pixel of the image  
+8. Select object class “Grizzly”  
+9. Check “is scary” boolean parameter  
+10. Select “Hand” tool  
+11. Left click on the image on (320, 320) point  
+12. Click [Delete] button  
+11. Left click on the image on (55, 55) point  
+12. Click [Backspace] button  
+13. Click save button  
+14. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Brown Bear\",\"is scary\":true}}]`
+
+### Case 7: Cancelling the markup of the current object
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 100, 100 pixel of the image  
+2. Label {(300, 300), (300, 400), (400, 300)} points.  
+2.1. left click on the 300, 300 pixel of the image  
+2.2. left click on the 300, 400 pixel of the image  
+2.3. left click on the 400, 300 pixel of the image  
+3. Perform a right-click (right mouse click)  
+4. Label {(50, 50), (50, 75), (75, 50)} polygon.  
+7.1. left click on the 50, 50 pixel of the image  
+7.2. left click on the 50, 75 pixel of the image  
+7.3. left click on the 75, 50 pixel of the image  
+7.4. left click on the 50, 50 pixel of the image  
+13. Click save button  
+14. Compare returned JSON markup to `[{\"points\".[[100,100],[100,200],[200,100]],\"parameters\":{}},{\"points\":[[50,50],[50,75],[75,50]],\"parameters\":{}}]`
+
+### Case 8: Check image brightness increases on clicking btn_brightness_high button
+
+1. Measure initial brightness of the image and save it’s value  
+2. Click brightness_high button  
+3. Measure current brightness of the image once again and save it’s value  
+4. Compare initial brightness value to the current one (check that current brightness value is higher than the initial one)
+
+### Case 9: Check image brightness decreases on clicking btn_brightness_low button
+
+1. Measure initial brightness of the image and save it’s value  
+2. Click brightness_low button  
+3. Measure current brightness of the image once again and save it’s value  
+4. Compare initial brightness value to the current one (check that current brightness value is lower than the initial one)
+
+### Case 10: Check image scaling
+
+0. Polygon tool is selected by default  
+1. Label {(100, 100), (100, 200), (200, 100), (200, 200)} polygon.  
+1.1. left click on the 100, 100 pixel of the image  
+1.2. left click on the 100, 200 pixel of the image  
+1.3. left click on the 200, 100 pixel of the image  
+1.4. left click on the 200, 200 pixel of the image  
+1.5. left click on the 100, 100 pixel of the image  
+2. Save width and height of #main-canvas and #svg_img blocks  
+3. Click btn_zoom_out button  
+4. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values  
+5. Click btn_zoom_in button  
+6. Check that current width and height of #main-canvas and #svg_img blocks are doubles of their saved values  
+7. Label {(110, 110), (110, 190), (190, 110), (190, 190)} polygon.  
+7.1. left click on the 220, 220 pixel of the image // as image is low scaled to 2x  
+7.2. left click on the 220, 380 pixel of the image // as image is low scaled to 2x  
+7.3. left click on the 380, 220 pixel of the image // as image is low scaled to 2x  
+7.4. left click on the 380, 380 pixel of the image // as image is low scaled to 2x  
+7.5. left click on the 220, 220 pixel of the image // as image is low scaled to 2x  
+8. Click btn_zoom_in button  
+9. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values multiplied by 4  
+10. Label {(120, 120), (120, 180), (180, 120), (180, 180)} polygon.  
+10.1. left click on the 480, 480 pixel of the image // as image is low scaled to 4x  
+10.2. left click on the 480, 720 pixel of the image // as image is low scaled to 4x  
+10.3. left click on the 720, 480 pixel of the image // as image is low scaled to 4x  
+10.4. left click on the 720, 720 pixel of the image // as image is low scaled to 4x  
+10.5. left click on the 720, 720 pixel of the image // as image is low scaled to 4x  
+11. Click btn_zoom_out button  
+12. Check that current width and height of #main-canvas and #svg_img blocks are doubles of their saved values  
+13. Label {(130, 130), (130, 170), (170, 130), (170, 170)} polygon.  
+13.1. left click on the 260, 260 pixel of the image // as image is low scaled to 2x  
+13.2. left click on the 260, 340 pixel of the image // as image is low scaled to 2x  
+13.3. left click on the 340, 260 pixel of the image // as image is low scaled to 2x  
+13.4. left click on the 340, 340 pixel of the image // as image is low scaled to 2x  
+13.5. left click on the 260, 260 pixel of the image // as image is low scaled to 2x  
+14. Click btn_zoom_out button  
+15. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values  
+16. Click save button  
+17. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100],[200,200]],\"parameters\":{}},{\"points\":[[110,110],[110,190],[190,110],[190,190]],\"parameters\":{}},{\"points\":[[120,120],[120,180],[180,120],[180,180]],\"parameters\":{}},{\"points\":[[130,130],[130,170],[170,130],[170,170]],\"parameters\":{}}]`
+
+### Case 11: Check history
+
+0. Polygon tool is selected by default  
+1. Check that historyRow0 DOM element does not exist  
+2. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+2.1. left click on the 100, 100 pixel of the image  
+2.2. left click on the 100, 200 pixel of the image  
+2.3. left click on the 200, 100 pixel of the image  
+2.4. left click on the 100, 100 pixel of the image  
+3. Check that historyRow0 DOM element exists and contains a string “Polygon was added and assigned an id 0”  
+4. Select object class “Class 0”  
+5. Check that historyRow1 DOM element exists and contains a string “Class of polygon 0 was changed to Class 0”  
+6. Check “is occluded” boolean parameter  
+7. Check that historyRow2 DOM element exists and contains a string “Parameter is occluded of polygon 0 was changed to true”  
+8. Select “option 1 name” option of “select an option” select parameter  
+9. Check that historyRow3 DOM element exists and contains a string “Parameter select an option of polygon 0 was changed to option 1 name”  
+10. Label {(300, 300), (300, 400), (400, 300)} polygon.  
+10.1. left click on the 300, 300 pixel of the image  
+10.2. left click on the 300, 400 pixel of the image  
+10.3. left click on the 400, 300 pixel of the image  
+10.4. left click on the 300, 300 pixel of the image  
+11. Check that historyRow4 DOM element exists and contains a string “Polygon was added and assigned an id 1”  
+12. Select “Hand” tool  
+13. Left click on the image on (120, 120) point  
+14. Click [Delete] button  
+15. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
+17. Left click on the image on (320, 320) point  
+18. Select object class “Class 0”  
+19. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to Class 0”  
+20. Compare returned JSON markup to 
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 0\"}}]`  
+21. Click “Undo” button (#delete-row)  
+22. Check that historyRow6 DOM element does not exist  
+23. Compare returned JSON markup to 
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
+24. Click “Undo” button (#delete-row)  
+25. Check that historyRow5 DOM element does not exist  
+26. Compare returned JSON markup to 
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
+27. Click “Undo” button (#delete-row)  
+28. Check that historyRow4 DOM element does not exist  
+29. Compare returned JSON markup to 
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}]`  
+30. Click “Undo” button (#delete-row)  
+31. Check that historyRow3 DOM element does not exist  
+32. Compare returned JSON markup to 
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true}}]`  
+33. Click “Redo” button (#add-row)  
+34. Check that historyRow3 DOM element exists and contains a string “Parameter select an option of polygon 0 was changed to option 1 name”  
+35. Compare returned JSON markup to 
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}]`  
+36. Click “Redo” button (#add-row)  
+37. Check that historyRow4 DOM element exists and contains a string “Polygon was added and assigned an id 1”  
+38. Compare returned JSON markup to 
+`[{\"points\":[[100,100],[100,200],[200,100]],\"parameters\":{\"class\":\"Class 0\",\"is occluded\":true,\"select an option\":\"option 1 name\"}}, {\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
+39. Click “Redo” button (#add-row)  
+40. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
+41. Compare returned JSON markup to 
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`  
+42. Click “Redo” button (#add-row)  
+43. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to Class 0”  
+44. Compare returned JSON markup to 
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 0\"}}]`  
+45. Click “Undo” button (#delete-row)  
+46. Check that historyRow6 DOM element does not exist  
+47. Compare returned JSON markup to 
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`
+48. Check that #delete-row DOM element does not contain class “disabled”  
+49. Left click on the image on (320, 320) point // “Hand” tool is still selected at this point  
+50. Select object class “Class 1”  
+51. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to Class 1”  
+52. Compare returned JSON markup to 
+`[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"Class 1\"}}]`  
+53. Check that #delete-row DOM element does contain class “disabled”
+
+### Case 12: Check switching between languages
+
+0. Polygon tool is selected by default  
+1. Check that activeLanguage.getLanguageName() returns “english”  
+2. Check that #messagespace DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
+3. Check that #label-parameters-block-title DOM element contains a string returned by language.english().labelParameters  
+4. Check that #history-block-title DOM element contains a string returned by language.english().history  
+5. Label {(100, 100), (100, 200), (200, 100)} polygon.  
+5.1. left click on the 100, 100 pixel of the image  
+5.2. left click on the 100, 200 pixel of the image  
+5.3. left click on the 200, 100 pixel of the image  
+5.4. left click on the 100, 100 pixel of the image  
+6. Check that historyRow0 DOM element exists and contains a string returned by language.english().polygonWasAddedAndAssignedAnId  
+7. Call selectLanguage(language.russian()); method  
+8. Check that activeLanguage.getLanguageName() returns “russian”  
+9. Check that #messagespace DOM element contains either a string returned by language.russian().markupImageWithToolsNotificationString, or a string returned by language.russian().notTheFullImageWillBeShownNotificationString  
+10. Check that #label-parameters-block-title DOM element contains a string returned by language.russian().labelParameters  
+11. Check that #history-block-title DOM element contains a string returned by language.russian().history  
+12. Check that historyRow0 DOM element exists and contains a string returned by language.russian().polygonWasAddedAndAssignedAnId  
+13. Call selectLanguage(language.english()); method  
+14. Check that activeLanguage.getLanguageName() returns “english”  
+15. Check that #messagespace DOM element contains either a string returned by language.english().markupImageWithToolsNotificationString, or a string returned by language.english().notTheFullImageWillBeShownNotificationString  
+16. Check that #label-parameters-block-title DOM element contains a string returned by language.english().labelParameters  
+17. Check that #history-block-title DOM element contains a string returned by language.english().history
+18. Check that historyRow0 DOM element exists and contains a string returned by language.english().polygonWasAddedAndAssignedAnId
