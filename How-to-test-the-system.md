@@ -54,7 +54,15 @@ We will start by configuring testing environment. If you have already configured
 
     [https://sites.google.com/a/chromium.org/chromedriver/downloads](https://sites.google.com/a/chromium.org/chromedriver/downloads)
 
+7. Configure a server that runs the system on localhost on 63342 port
+
+    Although, you may use different solutions in order to do so, we strongly recommend to download [WebStorm IDE](https://www.jetbrains.com/webstorm/download), and run `main_local.html` as a JavaScript Debug application (Right click on the `main_local.html` in the project structure in WebStorm IDE and select "Run 'main_local.html'". Use [this instruction](https://www.jetbrains.com/help/webstorm/run-debug-configuration-javascript-debug.html) for configuration reference).
+
 ## Running tests
+
+0. Start a server that runs the system on localhost on 63342 port
+
+    Although, you may use different solutions in order to do so, we strongly recommend to download [WebStorm IDE](https://www.jetbrains.com/webstorm/download), and run `main_local.html` as a JavaScript Debug application (Use [this instruction](https://www.jetbrains.com/help/webstorm/running-applications.html) for reference).
 
 1. Start selenium standalone server.
 
