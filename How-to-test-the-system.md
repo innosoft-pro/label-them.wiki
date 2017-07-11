@@ -48,6 +48,7 @@ We will start by configuring testing environment. If you have already configured
 
     Where YOUR_PLATFORM is your target platform. You can view all supported platforms [here](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities#used-by-the-selenium-server-for-browser-selection)
 
+    Set `waitforTimeout` parameters value to 50000.
 
 
 4. Specify project folder name
