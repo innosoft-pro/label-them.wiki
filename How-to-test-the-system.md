@@ -41,6 +41,27 @@ We will start by configuring testing environment. If you have already configured
 3. Open `wdio.conf.js`
 
     On line 47 replace “firefox” with “chrome” 
+    
+    Add the following line right below line 47:
+
+    `platform: 'YOUR_PLATFORM'`
+
+    Your capabilities should look similar to this:
+
+`capabilities: [{
+        // maxInstances can get overwritten per capability. So if you have an in-house Selenium
+        // grid with only 5 firefox instances available you can make sure that not more than
+        // 5 instances get started at a time.
+        maxInstances: 5,
+        //
+        browserName: 'chrome',
+        // Change it to the your platform (available platforms are WINDOWS, LINUX, MAC etc)
+        // see https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities#introduction for the full list
+        platform: 'MAC'
+    }],
+`
+
+
 
 4. Specify project folder name
 
