@@ -42,23 +42,11 @@ We will start by configuring testing environment. If you have already configured
 
     On line 47 replace “firefox” with “chrome” 
     
-    Add the following line right below line 47:
+    Add the following line right after line 47:
 
     `platform: 'YOUR_PLATFORM'`
 
-    Your capabilities should look similar to this:
-`capabilities: [{
-// maxInstances can get overwritten per capability. So if you have an in-house 
-// grid with only 5 firefox instances available you can make sure that not more than
-// 5 instances get started at a time.
-maxInstances: 5,
-//
-browserName: 'chrome',
-// Change it to the your platform (available platforms are WINDOWS, LINUX, MAC etc)
-// see https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities#introduction for the full list
-platform: 'MAC'
-    }],
-`
+    Where YOUR_PLATFORM is your target platform. You can view all supported platforms [here](https://github.com/SeleniumHQ/selenium/wiki/DesiredCapabilities#used-by-the-selenium-server-for-browser-selection)
 
 
 
