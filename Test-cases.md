@@ -100,7 +100,7 @@ Test cases include:
 4. Click [Ctrl] + [Shift] + [z] // Redo the addition of the latest cancelled point  
 5. left click on the 100, 100 pixel of the image  
 6. Click save button  
-7. Compare returned JSON markup to `[{\"points\".[[100,100],[100,200],[200,100],[200,200]],\"parameters\":{}}]`
+7. Compare returned JSON markup to `[{\"points\":[[100,100],[100,200],[200,100],[200,200]],\"parameters\":{}}]`
 
 ### Case 6
 **Deletion of selected polygons**
