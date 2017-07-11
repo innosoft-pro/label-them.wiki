@@ -177,13 +177,13 @@ Test cases include:
 **Image scaling**
 
 0. Polygon tool is selected by default  
-1. Label {(100, 100), (100, 200), (200, 100), (200, 200)} polygon.  
-1.1. left click on the 100, 100 pixel of the image  
-1.2. left click on the 100, 200 pixel of the image  
-1.3. left click on the 200, 100 pixel of the image  
-1.4. left click on the 200, 200 pixel of the image  
-1.5. left click on the 100, 100 pixel of the image  
-2. Save width and height of #main-canvas and #svg_img blocks  
+1. Save width and height of #main-canvas and #svg_img blocks  
+2. Label {(100, 100), (100, 200), (200, 100), (200, 200)} polygon.  
+2.1. left click on the 100, 100 pixel of the image  
+2.2. left click on the 100, 200 pixel of the image  
+2.3. left click on the 200, 100 pixel of the image  
+2.4. left click on the 200, 200 pixel of the image  
+2.5. left click on the 100, 100 pixel of the image  
 3. Click btn_zoom_out button  
 4. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values  
 5. Click btn_zoom_in button  
