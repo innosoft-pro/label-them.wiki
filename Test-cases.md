@@ -178,42 +178,42 @@ Test cases include:
 
 0. Polygon tool is selected by default  
 1. Save width and height of #main-canvas and #svg_img blocks  
-2. Label {(130, 130), (130, 170), (170, 170), (170, 130)}.  
-2.1. left click on the 130, 130 pixel of the image  
-2.2. left click on the 130, 170 pixel of the image  
-2.3. left click on the 170, 170 pixel of the image  
-2.4. left click on the 170, 130 pixel of the image  
-2.5. left click on the 130, 130 pixel of the image  
+2. Label {(65, 65), (65, 85), (85, 85), (85, 65)}.  
+2.1. left click on the 65, 65 pixel of the image  
+2.2. left click on the 65, 85 pixel of the image  
+2.3. left click on the 85, 85 pixel of the image  
+2.4. left click on the 85, 65 pixel of the image  
+2.5. left click on the 65, 65 pixel of the image  
 3. Click btn_zoom_out button  
 4. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values  
 5. Click btn_zoom_in button  
 6. Check that current width and height of #main-canvas and #svg_img blocks are doubles of their saved values  
-7. Label {(120, 120), (120, 180), (180, 180), (180, 120)} polygon.  
-7.1. left click on the 240, 240 pixel of the image // as image is low scaled to 2x  
-7.2. left click on the 240, 360 pixel of the image // as image is low scaled to 2x  
-7.3. left click on the 360, 360 pixel of the image // as image is low scaled to 2x  
-7.4. left click on the 360, 240 pixel of the image // as image is low scaled to 2x  
-7.5. left click on the 240, 240 pixel of the image // as image is low scaled to 2x  
+7. Label {(60, 60), (60, 90), (90, 90), (90, 60)} polygon.  
+7.1. left click on the 120, 120 pixel of the image // as image is low scaled to 2x  
+7.2. left click on the 120, 180 pixel of the image // as image is low scaled to 2x  
+7.3. left click on the 180, 180 pixel of the image // as image is low scaled to 2x  
+7.4. left click on the 180, 120 pixel of the image // as image is low scaled to 2x  
+7.5. left click on the 120, 120 pixel of the image // as image is low scaled to 2x  
 8. Click btn_zoom_in button  
 9. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values multiplied by 4  
-10. Label {(110, 110), (110, 190), (190, 190), (190, 110)} polygon.  
-10.1. left click on the 440, 440 pixel of the image // as image is low scaled to 4x  
-10.2. left click on the 440, 760 pixel of the image // as image is low scaled to 4x  
-10.3. left click on the 760, 760 pixel of the image // as image is low scaled to 4x  
-10.4. left click on the 760, 440 pixel of the image // as image is low scaled to 4x  
-10.5. left click on the 760, 760 pixel of the image // as image is low scaled to 4x  
+10. Label {(55, 55), (55, 95), (95, 95), (95, 55)} polygon.  
+10.1. left click on the 220, 220 pixel of the image // as image is low scaled to 4x  
+10.2. left click on the 220, 380 pixel of the image // as image is low scaled to 4x  
+10.3. left click on the 380, 380 pixel of the image // as image is low scaled to 4x  
+10.4. left click on the 380, 220 pixel of the image // as image is low scaled to 4x  
+10.5. left click on the 220, 220 pixel of the image // as image is low scaled to 4x  
 11. Click btn_zoom_out button  
 12. Check that current width and height of #main-canvas and #svg_img blocks are doubles of their saved values  
-13. Label {(100, 100), (100, 200), (200, 200), (200, 100)} polygon.  
-13.1. left click on the 200, 200 pixel of the image // as image is low scaled to 2x  
-13.2. left click on the 200, 400 pixel of the image // as image is low scaled to 2x  
-13.3. left click on the 400, 400 pixel of the image // as image is low scaled to 2x  
-13.4. left click on the 400, 200 pixel of the image // as image is low scaled to 2x  
-13.5. left click on the 200, 200 pixel of the image // as image is low scaled to 2x  
+13. Label {(50, 50), (50, 100), (50, 100), (100, 50)} polygon.  
+13.1. left click on the 100, 100 pixel of the image // as image is low scaled to 2x  
+13.2. left click on the 100, 200 pixel of the image // as image is low scaled to 2x  
+13.3. left click on the 200, 200 pixel of the image // as image is low scaled to 2x  
+13.4. left click on the 200, 100 pixel of the image // as image is low scaled to 2x  
+13.5. left click on the 100, 100 pixel of the image // as image is low scaled to 2x  
 14. Click btn_zoom_out button  
 15. Check that current width and height of #main-canvas and #svg_img blocks are equal to their saved values  
 16. Click save button  
-17. Compare returned JSON markup to `[{\"points\":[[130,130],[130,170],[170,170],[170,130]],\"parameters\":{}},{\"points\":[[120,120],[120,180],[180,180],[180,120]],\"parameters\":{}},{\"points\":[[110,110],[110,190],[190,190],[190,110]],\"parameters\":{}},{\"points\":[[100,100],[100,200],[200,200],[200,100]],\"parameters\":{}}]`
+17. Compare returned JSON markup to `[{\"points\":[[65,65],[65,85],[85,85],[85,65]],\"parameters\":{}},{\"points\":[[60,60],[60,90],[90,90],[90,60]],\"parameters\":{}},{\"points\":[[55,95],[55,95],[95,95],[95,55]],\"parameters\":{}},{\"points\":[[50,50],[50,100],[100,100],[100,50]],\"parameters\":{}}]`
 
 ### Case 11
 **History**
