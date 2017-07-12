@@ -68,9 +68,9 @@ Now since you have an account on Toloka it is time to create the task and deploy
 
 7. Scroll to the ```Task Interface``` section. Replace the contents of ```html``` field with the contents of ```main.html``` file located in ```PROJECT_ROOT\front``` folder:
 
-**NOTE:** We assume that you have already gone through the process of building the application. If you have not, please refer [to this guide first](https://github.com/innosoft-pro/label-them/wiki/Generating-source-files-for-YandexToloka).
+**NOTE:** You can download the source files that are needed to run the system on Yandex Toloka crowdsourcing platform (`main.html`, `app.js`, and `concat.min.css`) from the ["releases" repository page](https://github.com/innosoft-pro/label-them/releases).
 
-**NOTE:** You can also download the source files that are needed to run the system on Yandex Toloka crowdsourcing platform (`main.html`, `app.js`, and `concat.min.css`) from the ["releases" repository page](https://github.com/innosoft-pro/label-them/releases).
+**NOTE:** If you want to get latest commited features and bugfixes, you can retrieve systems source code from the `develop-toloka` branch, and generate source files for Yandex.Toloka on your own. For the instructions on this process, please refer [to this guide](https://github.com/innosoft-pro/label-them/wiki/Generating-source-files-for-YandexToloka).
 
 [![html.png](https://s28.postimg.org/6kbz4q7wt/html.png)](https://postimg.org/image/agpb0psw9/)
 
