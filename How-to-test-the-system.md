@@ -52,7 +52,7 @@ We will start by configuring testing environment. If you have already configured
     ```
     mochaOpts: {
         ui: 'bdd',
-        timeout: 20000
+        timeout: 25000
     }
     ```
 
