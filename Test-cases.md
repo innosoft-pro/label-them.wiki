@@ -239,10 +239,10 @@ Test cases include:
 10.4. left click on the 300, 300 pixel of the image  
 11. Check that historyRow4 DOM element exists and contains a string “Polygon was added and assigned an id 1”  
 12. Select “Hand” tool  
-13. Left click on the image on (120, 120) point  
+13. Left click on the image on (105, 120) point  
 14. Click [Delete] button  
 15. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
-17. Left click on the image on (320, 320) point  
+17. Left click on the image on (305, 320) point  
 18. Select object class “class 0”  
 19. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 0”  
 20. Compare returned JSON markup to 
