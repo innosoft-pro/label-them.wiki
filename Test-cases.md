@@ -291,6 +291,7 @@ Test cases include:
 53. Compare returned JSON markup to 
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 1\"}}]`  
 53. Check that #delete-row DOM element does contain class “disabled”
+54. Check that #add-row DOM element does not contain class “disabled”
 
 ### Case 12
 **Switching between languages**
