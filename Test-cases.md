@@ -279,15 +279,16 @@ Test cases include:
 43. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 0”  
 44. Compare returned JSON markup to 
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 0\"}}]`  
-45. Click “Undo” button (#delete-row)  
+45. Click “iconOnHistoryRow6” button (#iconOnHistoryRow6)  
 46. Check that historyRow6 DOM element does not exist  
-47. Compare returned JSON markup to 
+47. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
+48. Compare returned JSON markup to 
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{}}]`
-48. Check that #delete-row DOM element does not contain class “disabled”  
-49. Left click on the image on (320, 320) point // “Hand” tool is still selected at this point  
-50. Select object class “class 1”  
-51. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 1”  
-52. Compare returned JSON markup to 
+49. Check that #delete-row DOM element does not contain class “disabled”  
+50. Left click on the image on (320, 320) point // “Hand” tool is still selected at this point  
+51. Select object class “class 1”  
+52. Check that historyRow6 DOM element exists and contains a string “Class of polygon 1 was changed to class 1”  
+53. Compare returned JSON markup to 
 `[{\"points\":[[300,300],[300,400],[400,300]],\"parameters\":{\"class\":\"class 1\"}}]`  
 53. Check that #delete-row DOM element does contain class “disabled”
 
