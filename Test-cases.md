@@ -14,7 +14,7 @@ Test cases include:
 [Case 10: Image scaling](#case-10)  
 [Case 11: History](#case-11)  
 [Case 12: Switching between languages](#case-12)
-
+[Case 13: Minimap interaction](#case-13)
 ### Case 1
 **Labeling Process**
 
@@ -319,3 +319,12 @@ Test cases include:
 16. Check that #label-parameters-block-title DOM element contains a string returned by language.english().labelParameters  
 17. Check that #history-block-title DOM element contains a string returned by language.english().history
 18. Check that historyRow0 DOM element exists and contains a string returned by language.english().polygonWasAddedAndAssignedAnId
+
+### Case 13
+**Minimap interaction**
+
+1. Click zoom in to scale an image so even the small image is not able to fit the main canvas
+2. Find the current value of the main canvas scroll
+3. Click on the minimap      
+4. Find a new value of main canvas scroll 
+5. Check if scroll value has changed after click on the minimap
