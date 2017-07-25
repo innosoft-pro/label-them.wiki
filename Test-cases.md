@@ -13,7 +13,7 @@ Test cases include:
 [Case 9: Image brightness decrease on clicking btn_brightness_low button](#case-9)  
 [Case 10: Image scaling](#case-10)  
 [Case 11: History](#case-11)  
-[Case 12: Switching between languages](#case-12)
+[Case 12: Switching between languages](#case-12)  
 [Case 13: Minimap interaction](#case-13)
 ### Case 1
 **Labeling Process**
