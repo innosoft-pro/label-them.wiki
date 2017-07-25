@@ -14,6 +14,14 @@ The structure of that JSON file is described below.
         "class 2",
         "class N"
       ],
+      //OPTIONAL
+      "colors":
+      {
+        "class 0":"#468966",
+        "class 1":"#FFF0A5",
+        "class 2":"#FFB03B",
+        "class N":"#B64926"
+      },  
     
       "parameters":
       [
