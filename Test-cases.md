@@ -60,7 +60,7 @@ Test cases include:
 4.4. left click on the 300, 300 pixel of the image  
 5. Select object class “class 1”  
 6. Make sure “is occluded” boolean parameter is NOT checked  
-7. - // Removed in the releases after 1.4 
+7. `-` // Removed in the releases after 1.4 
 8. Left click on the image on (120, 120) point  
 9. Uncheck “is occluded” boolean parameter  
 10. Left click on the image on (320, 320) point  
@@ -127,7 +127,7 @@ Test cases include:
 7.4. left click on the 50, 50 pixel of the image  
 8. Select object class “class 1”  
 9. Check “is occluded” boolean parameter  
-10. - // Removed in the releases after 1.4 
+10. `-` // Removed in the releases after 1.4 
 11. Left click on the image on (320, 320) point  
 12. Click [Delete] button  
 11. Left click on the image on (55, 55) point  
@@ -238,7 +238,7 @@ Test cases include:
 10.3. left click on the 400, 300 pixel of the image  
 10.4. left click on the 300, 300 pixel of the image  
 11. Check that historyRow4 DOM element exists and contains a string “Polygon was added and assigned an id 1”  
-12. - // Removed in the releases after 1.4 
+12. `-` // Removed in the releases after 1.4 
 13. Left click on the image on (105, 120) point  
 14. Click [Delete] button  
 15. Check that historyRow5 DOM element exists and contains a string “Polygon with id 0 was deleted”  
