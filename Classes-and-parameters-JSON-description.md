@@ -14,6 +14,7 @@ The structure of that JSON file is described below.
         "class 2",
         "class N"
       ],
+
       //OPTIONAL
       "colors":
       {
