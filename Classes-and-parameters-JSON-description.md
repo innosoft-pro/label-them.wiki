@@ -79,3 +79,9 @@ Select parameters are represented by drop-down menus as one on the image below:
 
 ![Screenshot of a select parameter on GUI of the system
    v0.2](https://s18.postimg.org/vyscm7wi1/select_v0.2.png)
+
+## Configuring class colors
+
+To make annotating easier we provide the ability to specify colors for each class. To do so, create a new dict in classesandparams.json and specify a color for each class in HEX format. 
+
+The example configuration is shown above and marked with OPTIONAL comment. 
