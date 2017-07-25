@@ -82,6 +82,6 @@ Select parameters are represented by drop-down menus as one on the image below:
 
 ## Configuring class colors
 
-To make annotating easier we provide the ability to specify colors for each class. To do so, create a new dict in classesandparams.json and specify a color for each class in HEX format. 
+To make annotating easier we provide the ability to specify colors for each class. To do so, create a new dict in classesandparams.json and specify a color for each class in HEX format. Note that providing colors is optional and if no colors were supplied, the default color scheme will be used. The default color scheme can be located in [color_scheme.js](link_to_color_scheme_after_merge) file. 
 
 The example configuration is shown above and marked with OPTIONAL comment. 
