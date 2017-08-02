@@ -6,4 +6,8 @@ Delayed Acceptance can be enabled [during the creation of a pool](https://github
 
 ![Enabling Delayed Acceptance in Yandex.Toloka during the creation of a pool](https://s4.postimg.org/m1wxh1pn1/Screenshot_from_2017-08-02_15-45-19.png)
 
-During the assignment review reviewer (or Researcher) can ONLY either accept the markup provided by the Mechanical Turk, or decline it.
+During the assignment review reviewer (or Researcher) can ONLY either accept the markup provided by the Mechanical Turk, or reject it.
+
+For rejected markups Researcher will be asked to provide a comment, explaining why he declined it.
+
+A detailed guide on performing a review can be found at "Performing the review" section of the ["Reviewing Assignments" instruction](https://yandex.com/support/toloka-requester/concepts/accept.html).
