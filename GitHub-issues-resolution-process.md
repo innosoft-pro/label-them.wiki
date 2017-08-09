@@ -4,7 +4,7 @@ Issues marked with the “delighter” label are of low priority to the reposoto
 
 “question”, “bug”, and “enhancement” are the types of issues. 
 
-If the issues if marked with “question” label it means that the issue is more of a question than a request for new features or a report of broken features, but can sometimes lead to further discussion or changes of confusing or incongruous behavior or documentation.
+If the issues is marked with “question” label it means that the issue is more of a question than a request for new features or a report of broken features, but can sometimes lead to further discussion or changes of confusing or incongruous behavior or documentation.
 “Enhancement” issues describe points that can be improved in the way the system works at the moment of their report.  
 “Bug” issues documents broken, incorrect, or confusing behavior.
 
